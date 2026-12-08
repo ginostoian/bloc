@@ -1,2 +1,3 @@
 import "../globals.css";
-export default function RootRedirectLayout({children}:{children:React.ReactNode}){return <html lang="ro"><body>{children}</body></html>}
+import { fontVars } from "../fonts";
+export default function RootRedirectLayout({children}:{children:React.ReactNode}){return <html lang="ro" className={fontVars}><body>{children}</body></html>}

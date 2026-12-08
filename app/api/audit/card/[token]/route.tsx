@@ -8,8 +8,8 @@ import { siteUrl } from "@/lib/seo";
 
 export const runtime = "nodejs";
 
-const C = { bg: "#0b0a09", bg2: "#171513", ink: "#f5f2ed", muted: "#8f8a81", line: "#2a2622", accent: "#ff4d1f", good: "#3fbf73", ok: "#e2a42a" };
-const tone = (s: number) => (s >= 80 ? C.good : s >= 55 ? C.ok : C.accent);
+const C = { bg: "#000000", bg2: "#0b0b0a", ink: "#ffffff", muted: "#85857f", line: "#222220", accent: "#ffe501", bad: "#ff4d3d", good: "#3fbf73", ok: "#ff9f1a" };
+const tone = (s: number) => (s >= 80 ? C.good : s >= 55 ? C.ok : C.bad);
 const fonts = async () => {
   const dir = path.join(process.cwd(), "assets", "fonts");
   const [r, b, m] = await Promise.all(["Archivo_400Regular.ttf", "Archivo_800ExtraBold.ttf", "JetBrainsMono_500Medium.ttf"].map(f => readFile(path.join(dir, f))));

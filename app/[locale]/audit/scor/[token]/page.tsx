@@ -46,8 +46,8 @@ export default async function SharedScore({ params }: Params) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={`/api/audit/card/${token}?l=${locale}`} alt={d.title} width={1200} height={630} className="share-card" />
       <div className="share-next">
-        <div><div className="meta accent">// {ro ? "Rândul tău" : "Your turn"}</div><h2 className="display-sm">{ro ? "Cât ia site-ul tău?" : "How does your site score?"}</h2><AuditStart locale={locale} compact /></div>
-        <div><div className="meta accent">// {ro ? "Sau pune-i la încercare" : "Or put them to the test"}</div><h2 className="display-sm">{ro ? "Compară-ți site-ul cu al lor." : "Compare your site with theirs."}</h2><Link className="btn btn-outline" href={`/${locale}/audit/duel?b=${encodeURIComponent(p.b ? p.b.h : p.a.h)}`}>{ro ? "Începe duelul" : "Start the head-to-head"} →</Link></div>
+        <div><div className="meta eyebrow accent">{ro ? "Rândul tău" : "Your turn"}</div><h2 className="display-sm">{ro ? "Cât ia site-ul tău?" : "How does your site score?"}</h2><AuditStart locale={locale} compact /></div>
+        <div><div className="meta eyebrow accent">{ro ? "Sau pune-i la încercare" : "Or put them to the test"}</div><h2 className="display-sm">{ro ? "Compară-ți site-ul cu al lor." : "Compare your site with theirs."}</h2><Link className="btn btn-outline" href={`/${locale}/audit/duel?b=${encodeURIComponent(p.b ? p.b.h : p.a.h)}`}>{ro ? "Începe duelul" : "Start the head-to-head"} →</Link></div>
       </div>
     </section>
     <FinalCta locale={locale} title={ro ? "Un scor nu repară nimic. Noi, da." : "A score fixes nothing. We do."} text={ro ? "Trimite-ne rezultatul și îți spunem ce am repara primul, cât durează și cât costă. Preț fix, în scris." : "Send us the result and we will tell you what we would fix first, how long it takes and what it costs. Fixed price, in writing."} button={ro ? "Programează discuția gratuită" : "Book the free call"} />

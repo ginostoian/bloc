@@ -96,7 +96,7 @@ export function DuelTool({ locale }: { locale: Locale }) {
       {data.share ? <ShareBar token={data.share} locale={locale} text={ro ? `${data.a.host} ${data.a.scores.overall} vs ${data.b.host} ${data.b.scores.overall} în duelul de site-uri Bloc.` : `${data.a.host} ${data.a.scores.overall} vs ${data.b.host} ${data.b.scores.overall} in the Bloc head-to-head audit.`} /> : null}
 
       <div className="audit-band" style={{ marginTop: 40 }}>
-        <div><div className="meta accent">// {ro ? "Următorul pas" : "Next step"}</div><h2 className="display-sm">{diff < 0 ? (ro ? "Recuperează diferența. Apoi depășește-l." : "Close the gap. Then overtake them.") : (ro ? "Păstrează avansul. Concurența nu stă pe loc." : "Keep the lead. Your competitors will not stand still.")}</h2></div>
+        <div><div className="meta eyebrow accent">{ro ? "Următorul pas" : "Next step"}</div><h2 className="display-sm">{diff < 0 ? (ro ? "Recuperează diferența. Apoi depășește-l." : "Close the gap. Then overtake them.") : (ro ? "Păstrează avansul. Concurența nu stă pe loc." : "Keep the lead. Your competitors will not stand still.")}</h2></div>
         <div className="cta-row"><Link className="btn" href={`/${locale}/audit?url=${encodeURIComponent(data.a.host)}`}>{ro ? "Raportul complet PDF pentru site-ul meu" : "Full PDF report for my site"} →</Link><Link className="btn btn-outline" href={`/${locale}/contact?topic=roast&site=${encodeURIComponent(data.a.host)}`}>{ro ? "Vreau să-l depășesc" : "Help me overtake them"}</Link></div>
       </div>
     </div> : null}

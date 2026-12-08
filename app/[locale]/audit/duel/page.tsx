@@ -40,7 +40,7 @@ export default async function DuelPage({ params }: { params: Promise<{ locale: s
       <div style={{ marginTop: 40 }}><DuelTool locale={locale} /></div>
     </section>
     <section className="shell section">
-      <div className="meta">// FAQ</div>
+      <div className="meta eyebrow">FAQ</div>
       <h2 className="display" style={{ marginBottom: 40 }}>{ro ? "Despre duel." : "About the head-to-head."}</h2>
       <Faq items={faqs[locale]} />
     </section>

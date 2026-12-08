@@ -1,8 +1,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Locale } from "@/lib/i18n";
+import { ArrowBox, PixelWord } from "./pixel";
 
-export function Eyebrow({ children }: { children: ReactNode }) { return <div className="meta">{children}</div>; }
+export function Eyebrow({ children }: { children: ReactNode }) { return <div className="meta eyebrow">{children}</div>; }
 
 export function Accent({ text, accent }: { text: string; accent?: string }) {
   const parts = accent ? text.split(accent) : [text];
@@ -19,7 +20,7 @@ export function PageIntro({ locale, crumbs, title, accent, text, children }: { l
 
 export function FinalCta({ locale, title, text, button, href }: { locale: Locale; title: string; text: string; button: string; href?: string }) {
   const ro = locale === "ro";
-  return <section className="orange-section section"><div className="shell"><div className="meta">// {ro ? "Următorul pas" : "Next step"}</div><h2 className="display" style={{ maxWidth: 900 }}>{title}</h2><p className="lead" style={{ maxWidth: 620, margin: "28px 0" }}>{text}</p><div className="cta-row"><Link className="btn" href={href || `/${locale}/contact`}>{button} →</Link><Link className="btn btn-ghost-dark" href={`/${locale}/audit`}>{ro ? "Sau rulează auditul gratuit" : "Or run the free audit"}</Link></div><p className="meta" style={{ marginTop: 18 }}>{ro ? "Răspuns în 1 zi lucrătoare · Preț fix · Avansul înapoi după prima etapă" : "Reply within 1 business day · Fixed price · Deposit back after the first stage"}</p></div></section>;
+  return <section className="orange-section final-cta"><div className="shell section"><div className="final-grid"><div><div className="meta eyebrow">{ro ? "Următorul pas" : "Next step"}</div><h2 className="display">{title}</h2><p className="lead">{text}</p><div className="cta-row"><Link className="btn btn-dark" href={href || `/${locale}/contact`}>{button}<ArrowBox /></Link><Link className="btn btn-ghost-dark" href={`/${locale}/audit`}>{ro ? "Sau rulează auditul gratuit" : "Or run the free audit"}</Link></div><p className="meta final-note">{ro ? "Răspuns în 1 zi lucrătoare · Preț fix · Avansul înapoi după prima etapă" : "Reply within 1 business day · Fixed price · Deposit back after the first stage"}</p></div><PixelWord text="B" className="final-glyph" /></div></div></section>;
 }
 
 export function Faq({ items }: { items: [string, string][] }) {

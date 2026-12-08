@@ -36,7 +36,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
     </PageIntro>
 
     <section className="paper section"><div className="shell">
-      <div className="meta">// {ro ? "Misiunea" : "The mission"}</div>
+      <div className="meta eyebrow">{ro ? "Misiunea" : "The mission"}</div>
       <h2 className="display" style={{ maxWidth: 1100 }}>{ro ? "Să facem ca afacerile bune să fie găsite, înțelese și alese, în Google și în era AI." : "To make good businesses found, understood and chosen, on Google and in the age of AI."}</h2>
       <ol className="truths">{truths.map(([t, d], i) => <li key={t}><span className="number">0{i + 1}</span><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol>
     </div></section>
@@ -44,7 +44,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
     <section className="shell section">
       <div className="split">
         <div>
-          <div className="meta">// {ro ? "Cine conduce" : "Who leads"}</div>
+          <div className="meta eyebrow">{ro ? "Cine conduce" : "Who leads"}</div>
           <h2 className="display-sm" style={{ margin: "18px 0" }}>{brand.founder}</h2>
           <div className="meta accent">{ro ? "Fondator" : "Founder"}</div>
         </div>

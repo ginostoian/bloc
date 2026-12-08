@@ -44,7 +44,7 @@ export default async function Audit({ params }: { params: Promise<{ locale: stri
       <p className="body" style={{ marginTop: 26 }}>{ro ? "Vrei să vezi cum stai față de un concurent?" : "Want to see how you stack up against a competitor?"} <Link className="link-arrow" href={`/${locale}/audit/duel`}>{ro ? "Încearcă duelul de site-uri" : "Try the head-to-head audit"} →</Link></p>
     </section>
     <section className="shell section">
-      <div className="meta">// {ro ? "Ce verificăm" : "What we check"}</div>
+      <div className="meta eyebrow">{ro ? "Ce verificăm" : "What we check"}</div>
       <div className="grid3" style={{ marginTop: 30 }}>{(ro ? [
         ["Viteză", "Timp de răspuns, greutate, imagini moderne, cache, scripturi care blochează afișarea."], ["SEO", "Titlu, meta descriere, H1, sitemap, canonic, conținut, legături interne."], ["Căutare AI", "Schema.org, entitate, FAQ, llms.txt și accesul GPTBot, ClaudeBot și PerplexityBot."], ["Conformitate legală", "GDPR și cookie-uri, termeni, datele firmei (CUI, Reg. Com.), link ANPC SAL și, pentru magazine, retur și livrare."], ["Securitate", "HTTPS, HSTS, CSP, protecție la clickjacking și conținut mixt."], ["Accesibilitate", "Text alternativ, etichete, nume pentru linkuri și butoane, zoom."], ["Încredere & conversie", "Contact vizibil, adresă, dovezi sociale, îndemnuri și măsurare."]
       ] : [
@@ -52,7 +52,7 @@ export default async function Audit({ params }: { params: Promise<{ locale: stri
       ]).map(([t, d], i) => <div className="panel" key={t}><span className="number">0{i + 1}</span><h3>{t}</h3><p>{d}</p></div>)}</div>
     </section>
     <section className="shell section" style={{ paddingTop: 0 }}>
-      <div className="meta">// FAQ</div>
+      <div className="meta eyebrow">FAQ</div>
       <h2 className="display" style={{ marginBottom: 40 }}>{ro ? "Despre audit." : "About the audit."}</h2>
       <Faq items={faqs[locale]} />
     </section>

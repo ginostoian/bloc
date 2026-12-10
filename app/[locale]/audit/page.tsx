@@ -56,6 +56,6 @@ export default async function Audit({ params }: { params: Promise<{ locale: stri
       <h2 className="display" style={{ marginBottom: 40 }}>{ro ? "Despre audit." : "About the audit."}</h2>
       <Faq items={faqs[locale]} />
     </section>
-    <FinalCta locale={locale} title={ro ? "Ai raportul. Vrei și reparațiile?" : "Got the report. Want the fixes?"} text={ro ? "Trimite-ne raportul și îți spunem ce am repara primul, cât durează și cât costă. Preț fix, în scris." : "Send us the report and we will tell you what we would fix first, how long it takes and what it costs. Fixed price, in writing."} button={ro ? "Programează discuția gratuită" : "Book the free call"} />
+    <FinalCta locale={locale} title={ro ? "Ai raportul. Vrei și reparațiile?" : "Got the report. Want the fixes?"} text={ro ? "Trimite-ne raportul și îți spunem ce am repara primul, cât durează și cât costă. Preț fix, în scris, fără obligații." : "Send us the report and we'll tell you what we'd fix first, how long it takes and what it costs. Fixed price, in writing, no obligation."} button={ro ? "Programează discuția gratuită" : "Book the free call"} />
   </>;
 }

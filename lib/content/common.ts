@@ -12,20 +12,20 @@ export const platforms = ["Google", "ChatGPT", "Perplexity", "Gemini", "Claude",
 
 export const beliefs: L<[string, string][]> = {
   ro: [
-    ["Fără prezentări de 60 de slide-uri.", "Îți arătăm site-ul pe telefon, nu în PowerPoint. Primul link de test vine în a doua săptămână."],
-    ["Preț fix, nu ore pontate.", "Știi suma înainte să începem. Dacă durează mai mult, e problema noastră, nu a ta."],
-    ["Un da sau un nu sincer.", "Dacă nu te putem ajuta, îți spunem din prima și îți recomandăm pe cineva care poate."],
-    ["Publicăm, nu recomandăm.", "Schimbările ajung pe site-ul tău în fiecare săptămână. Rapoartele fără acțiune nu valorează nimic."],
-    ["Tot ce construim e al tău.", "Cod, domeniu, conturi și conținut, pe numele tău. Pleci oricând, cu tot."],
-    ["Măsurăm în cereri, nu în complimente.", "Un site e reușit când îți aduce clienți. Orice altceva e decor."]
+    ["Fără prezentări de 60 de slide-uri.", "Îți arătăm site-ul pe telefonul tău, nu în PowerPoint. Primul link de test îl primești în a doua săptămână."],
+    ["Preț fix, nu ore pontate.", "Știi suma înainte să începem. Dacă durează mai mult decât am estimat, e treaba noastră, nu a ta."],
+    ["Un da sau un nu sincer.", "Dacă nu suntem potriviți pentru tine, îți spunem din prima și te punem în legătură cu cineva care este."],
+    ["Publicăm, nu doar recomandăm.", "Schimbările ajung pe site-ul tău în fiecare săptămână. Un raport frumos, fără nicio acțiune, nu te ajută cu nimic."],
+    ["Tot ce construim e al tău.", "Codul, domeniul, conturile și conținutul sunt pe numele tău. Dacă pleci vreodată, le iei cu tine."],
+    ["Măsurăm în cereri, nu în complimente.", "Un site e reușit când îți aduce clienți. Restul e decor, oricât de frumos ar fi."]
   ],
   en: [
-    ["No 60-slide decks.", "We show you the site on your phone, not in PowerPoint. The first test link arrives in week two."],
-    ["Fixed price, not billable hours.", "You know the number before we start. If it takes longer, that is our problem, not yours."],
-    ["An honest yes or no.", "If we cannot help, we say so straight away and point you to someone who can."],
-    ["We ship, not suggest.", "Changes reach your site every week. Reports without action are worth nothing."],
-    ["Everything we build is yours.", "Code, domain, accounts and content, in your name. Leave any time and take it all."],
-    ["Measured in enquiries, not compliments.", "A website succeeds when it brings you customers. Everything else is decoration."]
+    ["No 60-slide decks.", "We show you the site on your own phone, not in PowerPoint. Your first test link arrives in week two."],
+    ["Fixed price, not billable hours.", "You know the number before we start. If it takes longer than we estimated, that's on us, not you."],
+    ["An honest yes or no.", "If we're not the right fit for you, we'll say so straight away and introduce you to someone who is."],
+    ["We ship, not just suggest.", "Changes reach your site every week. A beautiful report with no action behind it doesn't help you."],
+    ["Everything we build is yours.", "Code, domain, accounts and content are all in your name. If you ever leave, it all goes with you."],
+    ["Measured in enquiries, not compliments.", "A website succeeds when it brings you customers. Everything else is decoration, however pretty."]
   ]
 };
 
@@ -58,30 +58,30 @@ export const comparison: L<{ cols: [string, string, string, string]; rows: [stri
 
 export const guarantees: L<[string, string][]> = {
   ro: [
-    ["Avansul înapoi după prima etapă", "Vezi structura și primele texte. Dacă nu vrei să continuăm, primești avansul integral înapoi."],
-    ["90+ pe mobil sau reparăm gratuit", "Fiecare site pe care îl lansăm trece de 90 în PageSpeed Insights pe mobil. Altfel, optimizăm pe banii noștri."],
-    ["Banii înapoi după prima lună", "Pe SEO, SEO local și AEO: nu ești mulțumit după prima lună? Ceri banii în 7 zile și îi primești."],
-    ["Răspuns în 1 zi lucrătoare", "La orice mesaj, de la prima întrebare până la ultima modificare."]
+    ["Avansul înapoi după prima etapă", "Vezi structura și primele texte înainte să mergi mai departe. Dacă nu te convinge, îți returnăm avansul integral."],
+    ["90+ pe mobil sau reparăm gratuit", "Fiecare site pe care îl lansăm trece de 90 în PageSpeed Insights pe mobil. Dacă nu, îl optimizăm pe cheltuiala noastră."],
+    ["Banii înapoi după prima lună", "Pentru SEO, SEO local și AEO: dacă după prima lună nu ești mulțumit, ne scrii în 7 zile și îți returnăm banii."],
+    ["Răspuns în 1 zi lucrătoare", "La orice mesaj, de la prima întrebare până la ultima modificare. Nu rămâi cu întrebarea în aer."]
   ],
   en: [
-    ["Deposit back after the first stage", "See the structure and first copy. If you do not want to continue, your deposit comes back in full."],
-    ["90+ on mobile or we fix it free", "Every site we launch scores over 90 on mobile in PageSpeed Insights. Otherwise we optimise at our own cost."],
-    ["Money back after the first month", "On SEO, local SEO and AEO: not happy after month one? Ask within 7 days and get it back."],
-    ["A reply within 1 business day", "To every message, from the first question to the last change."]
+    ["Deposit back after the first stage", "See the structure and first copy before you commit further. If it doesn't convince you, your deposit comes back in full."],
+    ["90+ on mobile or we fix it free", "Every site we launch scores over 90 on mobile in PageSpeed Insights. If one doesn't, we optimise it at our own cost."],
+    ["Money back after the first month", "For SEO, local SEO and AEO: if you're not happy after month one, tell us within 7 days and we'll refund you."],
+    ["A reply within 1 business day", "To every message, from the first question to the last change. You're never left waiting."]
   ]
 };
 
 export const startSteps: L<[string, string, string][]> = {
   ro: [
-    ["În 1 zi lucrătoare", "Îți răspundem.", "Ne uităm pe site și pe întrebarea ta. Primești un da și ce ne trebuie sau un nu sincer."],
-    ["În aceeași săptămână", "Discutăm 30 de minute.", "Fără prezentări. Îți spunem ce am construi primul, cât durează și cât costă."],
-    ["La 48 de ore după discuție", "Primești oferta fixă.", "Livrabile, termene și preț, în scris. Nimic ascuns."],
-    ["Din săptămâna următoare", "Lucrăm.", "Vezi progresul pe linkuri de test și ne scrii direct, nu prin tichete."]
+    ["În 1 zi lucrătoare", "Îți răspundem.", "Ne uităm pe site-ul tău și pe ce ne-ai scris. Primești un da și ce ne trebuie de la tine, sau un nu sincer."],
+    ["În aceeași săptămână", "Vorbim 30 de minute.", "Fără prezentări și fără presiune. Îți spunem ce am face primul, cât durează și cât costă, apoi te gândești în liniște."],
+    ["La 48 de ore după discuție", "Primești oferta fixă.", "Livrabile, termene și preț, în scris. Fără litere mici."],
+    ["Din săptămâna următoare", "Începem lucrul.", "Vezi progresul pe linkuri de test și ne scrii direct, nu prin tichete."]
   ],
   en: [
-    ["Within 1 business day", "We reply.", "We look at your site and your question. You get a yes and what we need, or an honest no."],
-    ["The same week", "We talk for 30 minutes.", "No pitch deck. We tell you what we would build first, how long it takes and what it costs."],
-    ["48 hours after the call", "You get a fixed proposal.", "Deliverables, timelines and price, in writing. Nothing hidden."],
+    ["Within 1 business day", "We reply.", "We look at your site and what you wrote. You get a yes and what we need from you, or an honest no."],
+    ["The same week", "We talk for 30 minutes.", "No pitch deck, no pressure. We tell you what we'd do first, how long it takes and what it costs, then you think it over in your own time."],
+    ["48 hours after the call", "You get a fixed proposal.", "Deliverables, timelines and price, in writing. No small print."],
     ["From the next week", "We get to work.", "You follow progress on test links and message us directly, not through tickets."]
   ]
 };
@@ -140,35 +140,35 @@ export const projects: L<Project[]> = {
 
 export const homeFaqs: L<[string, string][]> = {
   ro: [
-    ["Cât costă un site făcut de Bloc?", "Un landing page pornește de la 900 €, un site de prezentare de la 2.400 €, iar un magazin online de la 4.900 €. Primești prețul final, fix, în scris, înainte să începem."],
-    ["Cât durează?", "Un landing page: 10 zile lucrătoare. Un site de prezentare: 3–4 săptămâni. Un magazin online: 6–8 săptămâni. Termenele sunt trecute în contract."],
-    ["Ce se întâmplă dacă nu sunt mulțumit?", "După prima etapă vezi structura și primele texte. Dacă nu vrei să continuăm, îți returnăm avansul integral. Pe serviciile lunare poți cere banii înapoi după prima lună."],
-    ["Trebuie să știu exact ce îmi trebuie?", "Nu. Spune-ne ce vinzi și unde pierzi clienți sau timp. În 30 de minute stabilim împreună ce merită construit primul."],
-    ["Al cui este site-ul după lansare?", "Al tău, integral: cod, domeniu, găzduire, conturi și conținut. Nu te legăm de noi."],
+    ["Cât costă un site făcut de Bloc?", "Un landing page pornește de la 900 €, un site de prezentare de la 2.400 €, iar un magazin online de la 4.900 €. Toate prețurile sunt publice, iar suma finală o primești fixă, în scris, înainte să plătești ceva."],
+    ["Cât durează?", "Un landing page: 10 zile lucrătoare. Un site de prezentare: 3–4 săptămâni. Un magazin online: 6–8 săptămâni. Termenele intră în contract, nu rămân simple promisiuni."],
+    ["Ce se întâmplă dacă nu sunt mulțumit?", "După prima etapă vezi structura și primele texte. Dacă nu vrei să continuăm, îți returnăm avansul integral. La serviciile lunare poți cere banii înapoi după prima lună. Preferăm un client mulțumit unuia prins într-un contract."],
+    ["Trebuie să știu exact ce îmi trebuie?", "Deloc. Spune-ne doar ce vinzi și unde simți că pierzi clienți sau timp. În 30 de minute stabilim împreună ce merită făcut primul și ce poate aștepta."],
+    ["Al cui este site-ul după lansare?", "Al tău, integral: cod, domeniu, găzduire, conturi și conținut. Nu te legăm de noi. Dacă rămâi, să fie pentru că vrei."],
     ["Lucrați doar cu firme din România?", "Lucrăm cu firme din România, Marea Britanie și restul Europei, în română și engleză. Totul se face remote, cu întâlniri video."],
-    ["Ce înseamnă că site-ul e pregătit pentru căutarea AI?", "Că asistenți ca ChatGPT, Perplexity și Google AI Overviews îl pot citi, înțelege și cita: conținut randat pe server, date structurate, răspunsuri directe și fișier llms.txt."],
-    ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la proiect. Fără account manageri și fără tichete. Răspundem în maximum o zi lucrătoare."]
+    ["Ce înseamnă că site-ul e pregătit pentru căutarea AI?", "Că asistenți ca ChatGPT, Perplexity și Google AI Overviews îl pot citi, înțelege și cita când cineva întreabă de ce oferi tu. Tehnic: conținut randat pe server, date structurate, răspunsuri directe și fișier llms.txt."],
+    ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la site-ul tău, fără account manageri și fără tichete. Orice mesaj trimis prin site ajunge la Gino, fondatorul. Răspundem în maximum o zi lucrătoare."]
   ],
   en: [
-    ["How much does a Bloc website cost?", "Landing pages start at €900, business websites at €2,400 and online stores at €4,900. You get the final fixed price in writing before we start."],
-    ["How long does it take?", "A landing page: 10 business days. A business website: 3–4 weeks. An online store: 6–8 weeks. Timelines are written into the contract."],
-    ["What if I am not happy?", "After the first stage you see the structure and first copy. If you do not want to continue, we refund your deposit in full. On monthly services you can ask for your money back after month one."],
-    ["Do I need to know exactly what I need?", "No. Tell us what you sell and where you lose customers or time. In 30 minutes we agree what is worth building first."],
-    ["Who owns the site after launch?", "You do, entirely: code, domain, hosting, accounts and content. We do not lock you in."],
+    ["How much does a Bloc website cost?", "Landing pages start at €900, business websites at €2,400 and online stores at €4,900. Every price is public, and you get your final fixed figure in writing before you pay anything."],
+    ["How long does it take?", "A landing page: 10 business days. A business website: 3–4 weeks. An online store: 6–8 weeks. Timelines go into the contract, not just into a promise."],
+    ["What if I'm not happy?", "After the first stage you see the structure and first copy. If you don't want to continue, we refund your deposit in full. On monthly services you can ask for your money back after month one. We'd rather have a happy client than one stuck in a contract."],
+    ["Do I need to know exactly what I need?", "Not at all. Just tell us what you sell and where you feel you're losing customers or time. In 30 minutes we'll agree what's worth doing first and what can wait."],
+    ["Who owns the site after launch?", "You do, entirely: code, domain, hosting, accounts and content. We don't lock you in. If you stay, it should be because you want to."],
     ["Do you only work with Romanian businesses?", "We work with businesses in Romania, the UK and across Europe, in English and Romanian. Everything is remote, with video calls."],
-    ["What does ready for AI search mean?", "That assistants like ChatGPT, Perplexity and Google AI Overviews can read, understand and cite your site: server-rendered content, structured data, direct answers and an llms.txt file."],
-    ["Who do I talk to during the project?", "Directly with the people doing the work. No account managers, no tickets. We reply within one business day."]
+    ["What does ready for AI search mean?", "That assistants like ChatGPT, Perplexity and Google AI Overviews can read, understand and cite your site when someone asks about what you offer. Technically: server-rendered content, structured data, direct answers and an llms.txt file."],
+    ["Who do I talk to during the project?", "Directly with the people working on your site, with no account managers and no tickets. Every message sent through the site reaches Gino, the founder. We reply within one business day."]
   ]
 };
 
 export const pricingFaqs: L<[string, string][]> = {
   ro: [
-    ["De ce prețuri fixe?", "Pentru că tu planifici un buget, nu un risc. Dacă un proiect durează mai mult decât am estimat, costul este al nostru."],
+    ["De ce prețuri fixe?", "Ca să planifici un buget, nu un risc. Dacă un proiect durează mai mult decât am estimat, costul este al nostru."],
     ["Ce nu este inclus în preț?", "Domeniul, abonamentele platformelor (de exemplu Shopify), licențele de imagini premium și costurile de reclame. Le plătești direct furnizorilor, fără adaos."],
     ["Cum se plătește?", "Proiectele: 40% avans, 40% la aprobarea designului, 20% la lansare. Serviciile lunare: la începutul fiecărei luni, fără contract pe termen lung."],
     ["Emiteți factură?", "Da, factură fiscală pentru fiecare plată, în lei sau euro, pentru firme din România și din UE."],
     ["Pot combina servicii?", "Da. Un site nou plus 3 luni de SEO primește 10% reducere la proiect."],
-    ["De ce sunteți mai ieftini decât o agenție mare?", "Pentru că nu plătim birouri de prestigiu, account manageri sau prezentări. Folosim AI și unelte proprii ca să livrăm mai repede, iar economia ajunge la tine."]
+    ["De ce sunteți mai ieftini decât o agenție mare?", "Nu pentru că tăiem din calitate. Nu plătim birouri de prestigiu, account manageri sau prezentări. Folosim AI și unelte proprii ca să lucrăm mai repede, iar diferența rămâne la tine."]
   ],
   en: [
     ["Why fixed prices?", "Because you plan a budget, not a risk. If a project takes longer than we estimated, that cost is ours."],
@@ -176,7 +176,7 @@ export const pricingFaqs: L<[string, string][]> = {
     ["How do payments work?", "Projects: 40% deposit, 40% on design approval, 20% at launch. Monthly services: at the start of each month, no long-term contract."],
     ["Do you issue invoices?", "Yes, a proper invoice for every payment, in EUR or RON, for businesses in Romania, the UK and the EU."],
     ["Can I combine services?", "Yes. A new website plus 3 months of SEO gets 10% off the project."],
-    ["Why are you cheaper than a big agency?", "We do not pay for prestige offices, account managers or pitch decks. We use AI and our own tools to deliver faster, and the savings reach you."]
+    ["Why are you cheaper than a big agency?", "Not by cutting corners. We don't pay for prestige offices, account managers or pitch decks. We use AI and our own tools to work faster, and the savings stay with you."]
   ]
 };
 

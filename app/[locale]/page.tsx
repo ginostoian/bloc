@@ -37,13 +37,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         </h1>
         <div className="hero-split">
           <div className="hero-copy">
-            <p className="lead">{ro ? "Construim site-uri rapide care spun clar ce vinzi, apoi te ducem acolo unde întreabă clienții: în Google, ChatGPT, Perplexity și AI Overviews." : "We build fast websites that say clearly what you sell, then put you where buyers ask: Google, ChatGPT, Perplexity and AI Overviews."}</p>
-            <p className="body">{ro ? "Preț fix, termene în contract și avansul înapoi dacă nu ești mulțumit după prima etapă. Pentru firme de servicii, clinici, magazine online și B2B din România, UK și Europa." : "Fixed prices, deadlines in the contract and your deposit back if you are not happy after the first stage. For service businesses, clinics, online stores and B2B firms across Romania, the UK and Europe."}</p>
+            <p className="lead">{ro ? "Îți facem un site rapid care spune clar ce vinzi, apoi te ajutăm să apari acolo unde clienții tăi caută și întreabă: Google, ChatGPT, Perplexity și AI Overviews." : "We build you a fast website that says clearly what you sell, then help you show up where your customers search and ask: Google, ChatGPT, Perplexity and AI Overviews."}</p>
+            <p className="body">{ro ? "Preț fix, termene în contract și avansul înapoi dacă prima etapă nu te convinge. Lucrăm cu firme de servicii, clinici, magazine online și B2B din România, UK și Europa." : "Fixed prices, deadlines in the contract and your deposit back if the first stage doesn't convince you. We work with service businesses, clinics, online stores and B2B firms across Romania, the UK and Europe."}</p>
           </div>
           <div className="hero-audit">
-            <div className="meta">{ro ? "Vezi în 30 de secunde ce te costă site-ul actual" : "See in 30 seconds what your current site is costing you"}</div>
+            <div className="meta">{ro ? "Curios cum stă site-ul tău? Află în 30 de secunde." : "Curious how your site is doing? Find out in 30 seconds."}</div>
             <AuditStart locale={locale} />
-            <div className="hero-audit-foot"><span className="meta">{ro ? "Gratuit · 60+ verificări · Raport PDF" : "Free · 60+ checks · PDF report"}</span><Link className="link-arrow" href={`/${locale}/contact`}>{ro ? "Sau vorbește cu un om" : "Or talk to a person"} →</Link></div>
+            <div className="hero-audit-foot"><span className="meta">{ro ? "Gratuit · Fără cont · 60+ verificări" : "Free · No sign-up · 60+ checks"}</span><Link className="link-arrow" href={`/${locale}/contact`}>{ro ? "Preferi să vorbești cu un om?" : "Rather talk to a person?"} →</Link></div>
           </div>
         </div>
         <StatStrip locale={locale} />
@@ -56,18 +56,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
     <section className="shell section problem">
       <div className="problem-head">
-        <Eyebrow>{ro ? "Trei lucruri pe care agențiile nu ți le spun" : "Three things agencies will not tell you"}</Eyebrow>
-        <h2 className="display">{ro ? <>Ai un site. Dar ai <em className="serif accent">clienți</em> de pe el?</> : <>You have a site. Does it bring <em className="serif accent">customers</em>?</>}</h2>
+        <Eyebrow>{ro ? "Trei lucruri pe care puțini ți le spun" : "Three things few people will tell you"}</Eyebrow>
+        <h2 className="display">{ro ? <>Ai un site. Îți aduce și <em className="serif accent">clienți</em>?</> : <>You have a site. Is it bringing you <em className="serif accent">customers</em>?</>}</h2>
         <PixelMark size={56} className="problem-mark" />
       </div>
       <div className="problem-grid">{(ro ? [
-        ["Redesign-ul nu e o strategie.", "Un site mai frumos, cu aceleași argumente în aceeași ordine, aduce aceleași rezultate. Problema e aproape mereu mesajul, nu culoarea.", "layers"],
-        ["Clienții tăi întreabă AI-ul.", "Tot mai mulți cumpărători cer o recomandare de la ChatGPT înainte să caute pe Google. Dacă AI-ul nu te cunoaște, nu te recomandă.", "chat"],
-        ["Fiecare secundă te costă.", "Peste jumătate din vizitatorii de pe mobil pleacă dacă pagina durează peste 3 secunde. Plătești reclame pentru oameni care nu văd niciodată oferta.", "bolt"]
+        ["Un redesign nu e o strategie.", "Un site mai frumos, cu aceleași argumente în aceeași ordine, aduce de obicei aceleași rezultate. Aproape mereu, problema e mesajul, nu culorile.", "layers"],
+        ["Clienții tăi întreabă AI-ul.", "Tot mai mulți oameni cer o recomandare de la ChatGPT înainte să caute pe Google. Dacă AI-ul nu știe cine ești, nu are cum să te recomande.", "chat"],
+        ["Fiecare secundă contează.", "Peste jumătate din vizitatorii de pe mobil pleacă dacă pagina se încarcă în peste 3 secunde. Dacă plătești reclame, o parte din oameni nici nu apucă să-ți vadă oferta.", "bolt"]
       ] : [
-        ["A redesign is not a strategy.", "A prettier site with the same arguments in the same order brings the same results. The problem is almost always the message, not the colours.", "layers"],
-        ["Your buyers ask AI.", "More and more buyers ask ChatGPT for a recommendation before they search Google. If AI does not know you, it will not recommend you.", "chat"],
-        ["Every second costs you.", "More than half of mobile visitors leave when a page takes over 3 seconds. You pay for ads that people never see the offer behind.", "bolt"]
+        ["A redesign is not a strategy.", "A prettier site with the same arguments in the same order usually brings the same results. The problem is almost always the message, not the colours.", "layers"],
+        ["Your customers ask AI.", "More and more people ask ChatGPT for a recommendation before they search Google. If AI doesn't know who you are, it can't recommend you.", "chat"],
+        ["Every second counts.", "More than half of mobile visitors leave when a page takes over 3 seconds. If you run ads, some of those people never even see your offer.", "bolt"]
       ]).map(([t, d, icon], i) => <article className="problem-card" key={t}><div><span className="number">0{i + 1}</span><h3>{t}</h3><p>{d}</p></div><PixelIcon name={icon} className="problem-icon" /></article>)}</div>
     </section>
 
@@ -79,8 +79,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
     <section className="shell section" style={{ paddingTop: 0 }}>
       <Eyebrow>{ro ? "Ce facem" : "What we do"}</Eyebrow>
-      <h2 className="display" style={{ maxWidth: 900 }}>{ro ? "Nouă servicii. Un singur scop: mai mulți clienți." : "Nine services. One goal: more customers."}</h2>
-      <p className="lead">{ro ? "Construim site-ul, îl facem găsit și îl ținem în formă. Alegi doar piesele care rezolvă problema ta. Fiecare are preț public." : "We build the site, get it found and keep it in shape. You only pick the pieces that solve your problem. Every one has a public price."}</p>
+      <h2 className="display" style={{ maxWidth: 900 }}>{ro ? "Nouă servicii. Un singur scop: mai mulți clienți pentru tine." : "Nine services. One goal: more customers for you."}</h2>
+      <p className="lead">{ro ? "Construim site-ul, te ajutăm să fii găsit și avem grijă să rămână în formă. Nu trebuie să le iei pe toate: alegi doar ce rezolvă problema ta. Fiecare serviciu are prețul public." : "We build the site, help you get found and keep it in shape. You don't need all of it: just pick what solves your problem. Every service has a public price."}</p>
       <div style={{ marginTop: 45 }}><ServiceGroups locale={locale} /></div>
     </section>
 
@@ -90,7 +90,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <div className="shell">
         <Eyebrow>{ro ? "Rezultate" : "Results"}</Eyebrow>
         <h2 className="display" style={{ maxWidth: 950 }}>{ro ? <>Site-uri live, nu <em className="serif accent">mockup-uri</em> pe Dribbble.</> : <>Live sites, not <em className="serif accent">mockups</em> on Dribbble.</>}</h2>
-        <p className="lead">{ro ? "Deschide-le pe telefon. Așa arată munca noastră în lumea reală, nu într-o prezentare." : "Open them on your phone. This is what our work looks like in the real world, not in a pitch deck."}</p>
+        <p className="lead">{ro ? "Nu-ți cerem să ne crezi pe cuvânt. Deschide-le pe telefon, verifică viteza, citește textele. Așa arată munca noastră în lumea reală." : "Don't take our word for it. Open them on your phone, check the speed, read the copy. This is what our work looks like in the real world."}</p>
         <div style={{ marginTop: 50 }}><ProjectGrid locale={locale} /></div>
         <p style={{ marginTop: 28 }}><Link className="link-arrow" href={`/${locale}/rezultate`}>{ro ? "Vezi poveștile din spatele proiectelor" : "See the stories behind the projects"} →</Link></p>
       </div>
@@ -106,10 +106,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
     <section className="shell section" style={{ paddingTop: 0 }}>
       <Eyebrow>FAQ</Eyebrow>
-      <h2 className="display" style={{ marginBottom: 45 }}>{ro ? "Răspunsuri pe șleau." : "Straight answers."}</h2>
+      <h2 className="display" style={{ marginBottom: 45 }}>{ro ? "Ce ne întreabă oamenii cel mai des." : "What people ask us most."}</h2>
       <Faq items={homeFaqs[locale]} />
     </section>
 
-    <FinalCta locale={locale} title={ro ? "Hai să vedem ce te costă site-ul actual." : "Let's see what your current site is costing you."} text={ro ? "Trimite-ne adresa și două rânduri despre ce vinzi. În maximum o zi lucrătoare îți spunem ce am repara primul, cât durează și cât costă." : "Send us your URL and two lines about what you sell. Within one business day we will tell you what we would fix first, how long it takes and what it costs."} button={ro ? "Programează discuția gratuită" : "Book the free call"} />
+    <FinalCta locale={locale} title={ro ? "Hai să vedem împreună ce poate face site-ul tău." : "Let's look at what your site could be doing for you."} text={ro ? "Trimite-ne adresa și două rânduri despre ce vinzi. În maximum o zi lucrătoare îți spunem sincer ce am repara primul, cât durează și cât costă. Fără obligații." : "Send us your URL and two lines about what you sell. Within one business day we'll tell you honestly what we'd fix first, how long it takes and what it costs. No obligation."} button={ro ? "Hai să vorbim 30 de minute" : "Book a 30-minute chat"} />
   </>;
 }

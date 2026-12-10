@@ -10,12 +10,12 @@ export function StatStrip({ locale }: { locale: Locale }) {
 }
 
 export function PlatformRow({ locale }: { locale: Locale }) {
-  return <div className="platform-row"><span className="meta">{locale === "ro" ? "Te facem găsit în" : "We get you found on"}</span><ul>{platforms.map(p => <li key={p}>{p}</li>)}</ul></div>;
+  return <div className="platform-row"><span className="meta">{locale === "ro" ? "Te ajutăm să apari în" : "We help you show up on"}</span><ul>{platforms.map(p => <li key={p}>{p}</li>)}</ul></div>;
 }
 
 export function Beliefs({ locale, title }: { locale: Locale; title?: string }) {
   const ro = locale === "ro";
-  return <section className="shell section"><Eyebrow>{ro ? "Ce credem" : "What we believe"}</Eyebrow><h2 className="display" style={{ maxWidth: 1000 }}>{title || (ro ? <>Agențiile vând ore. <em className="serif accent block">Noi vindem rezultate.</em></> : <>Agencies sell hours. <em className="serif accent block">We sell outcomes.</em></>)}</h2><div className="grid3" style={{ marginTop: 50 }}>{beliefs[locale].map(([t, d], i) => <div className="panel" key={t}><span className="number">0{i + 1}</span><h3>{t}</h3><p>{d}</p></div>)}</div></section>;
+  return <section className="shell section"><Eyebrow>{ro ? "Ce credem" : "What we believe"}</Eyebrow><h2 className="display" style={{ maxWidth: 1000 }}>{title || (ro ? <>Câteva reguli simple. <em className="serif accent block">Le respectăm pe toate.</em></> : <>A few simple rules. <em className="serif accent block">We keep every one.</em></>)}</h2><div className="grid3" style={{ marginTop: 50 }}>{beliefs[locale].map(([t, d], i) => <div className="panel" key={t}><span className="number">0{i + 1}</span><h3>{t}</h3><p>{d}</p></div>)}</div></section>;
 }
 
 export function Comparison({ locale }: { locale: Locale }) {
@@ -57,5 +57,5 @@ export function ProjectGrid({ locale, detailed }: { locale: Locale; detailed?: b
 
 export function FounderNote({ locale }: { locale: Locale }) {
   const ro = locale === "ro";
-  return <aside className="founder"><div className="founder-mark" aria-hidden="true">G</div><div><p>{ro ? "„Fiecare mesaj trimis prin site ajunge la mine. Dacă te putem ajuta, îți spun cum și cât costă. Dacă nu, îți spun asta și îți recomand pe cineva care poate.”" : "\"Every message sent through this site reaches me. If we can help, I will tell you how and what it costs. If we cannot, I will say so and recommend someone who can.\""}</p><span className="meta">Gino Stoian · {ro ? "Fondator Bloc" : "Founder, Bloc"}</span></div></aside>;
+  return <aside className="founder"><div className="founder-mark" aria-hidden="true">G</div><div><p>{ro ? "„Salut, sunt Gino. Fiecare mesaj trimis prin site ajunge la mine și îl citesc personal. Dacă te putem ajuta, îți spun cum și cât costă. Dacă nu, îți spun sincer și îți recomand pe cineva care poate.”" : "\"Hi, I'm Gino. Every message sent through this site reaches me, and I read each one myself. If we can help, I'll tell you how and what it costs. If we can't, I'll say so honestly and recommend someone who can.\""}</p><span className="meta">Gino Stoian · {ro ? "Fondator Bloc" : "Founder, Bloc"}</span></div></aside>;
 }

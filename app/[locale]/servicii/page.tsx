@@ -25,6 +25,6 @@ export default async function Services({ params }: { params: Promise<{ locale: s
     <section className="shell section-tight" style={{ paddingTop: 0 }}><ServiceGroups locale={locale} /></section>
     <Comparison locale={locale} />
     <Guarantees locale={locale} />
-    <FinalCta locale={locale} title={ro ? "Începe cu problema, nu cu pachetul." : "Start with the problem, not a package."} text={ro ? "Arată-ne ce te blochează. Îți spunem ce am construi primul și cât costă, în maximum o zi lucrătoare." : "Show us what is holding you back. Within one business day we will tell you what we would build first and what it costs."} button={ro ? "Programează discuția gratuită" : "Book the free call"} />
+    <FinalCta locale={locale} title={ro ? "Începe cu problema, nu cu pachetul." : "Start with the problem, not a package."} text={ro ? "Spune-ne ce te blochează. În maximum o zi lucrătoare îți spunem ce am face primul și cât costă. Fără obligații." : "Tell us what's holding you back. Within one business day we'll tell you what we'd do first and what it costs. No obligation."} button={ro ? "Programează discuția gratuită" : "Book the free call"} />
   </>;
 }

@@ -7,8 +7,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { services } from "@/lib/content/services";
 
 const meta = {
-  ro: ["Servicii: site-uri, magazine online, SEO, căutare AI și automatizări | Bloc", "Nouă servicii cu prețuri publice: site-uri de prezentare, magazine online, landing pages, SEO, SEO local, AEO/GEO, automatizări AI, branding și mentenanță."],
-  en: ["Services: websites, e-commerce, SEO, AI search and automation | Bloc", "Nine services with public prices: business websites, online stores, landing pages, SEO, local SEO, AEO/GEO, AI automation, branding and maintenance."]
+  ro: ["Servicii web design, SEO și automatizări AI | Bloc", "Creare site-uri, magazine online, landing pages, SEO, SEO local, optimizare pentru ChatGPT, automatizări AI, branding și mentenanță. Toate cu preț public."],
+  en: ["Web design, SEO and AI services | Bloc", "Business websites, online stores, landing pages, SEO, local SEO, AI search optimisation, AI automation, branding and maintenance. Every price is public."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { Locale } from "./i18n";
+import { services } from "./content/services";
 
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://bloc.ro").replace(/\/$/, "");
 export const brand = {
@@ -9,8 +10,29 @@ export const brand = {
   city: "Cluj-Napoca",
   region: "Cluj",
   country: "RO",
-  areaServed: ["RO", "GB", "DE", "AT", "NL", "IE", "EU"]
+  areaServed: ["RO", "GB", "DE", "AT", "NL", "IE", "EU"],
+  /*
+   * Local SEO entity details. Fill these in when they are confirmed: every field left empty is
+   * simply left out of the schema. They must match Google Business Profile and every directory
+   * listing character for character (name, address, phone = "NAP").
+   */
+  phone: "",            // e.g. "+40 7xx xxx xxx"
+  streetAddress: "",    // e.g. "Strada Exemplu 1"
+  postalCode: "",       // e.g. "400000"
+  geo: null as null | { latitude: number; longitude: number },
+  openingHours: [] as string[], // e.g. ["Mo-Fr 09:00-18:00"]
+  googleBusinessProfile: "",    // the share link of the Google Business Profile
+  sameAs: [] as string[]        // LinkedIn, Instagram, Facebook, Clutch, Brig, etc.
 };
+
+const countryNames: Record<string, string> = { RO: "Romania", GB: "United Kingdom", DE: "Germany", AT: "Austria", NL: "Netherlands", IE: "Ireland" };
+/** Where Bloc works: its home city first (local SEO), then the countries it serves. */
+export const areaServed = [
+  { "@type": "City", name: "Cluj-Napoca", containedInPlace: { "@type": "AdministrativeArea", name: "Cluj" } },
+  ...brand.areaServed.map(c => c === "EU" ? { "@type": "Place", name: "European Union" } : { "@type": "Country", name: countryNames[c], identifier: c })
+];
+
+const priceNum = (p: string) => Number(p.replace(/[^\d]/g, ""));
 
 export function pageMetadata(locale: Locale, path: string, title: string, description: string, opts: { type?: "website" | "article"; publishedTime?: string; noIndex?: boolean } = {}): Metadata {
   const urlPath = `/${locale}${path}`;
@@ -51,9 +73,25 @@ export function organizationSchema(locale: Locale) {
       ? "Bloc construiește site-uri rapide, SEO, optimizare pentru căutarea AI și automatizări AI pentru afaceri din România, Marea Britanie și Europa. Preț fix, termene scrise și garanție pe prima etapă."
       : "Bloc builds fast websites, SEO, AI search optimisation and AI automation for businesses in Romania, the UK and Europe. Fixed prices, written timelines and a first-stage guarantee.",
     slogan: ro ? "Construim, nu promitem." : "We build, not promise.",
-    founder: { "@type": "Person", name: brand.founder, jobTitle: "Founder" },
-    address: { "@type": "PostalAddress", addressLocality: brand.city, addressRegion: brand.region, addressCountry: brand.country },
-    areaServed: brand.areaServed.map(c => ({ "@type": c === "EU" ? "Place" : "Country", name: c })),
+    founder: { "@type": "Person", "@id": `${siteUrl}/#founder`, name: brand.founder, jobTitle: "Founder" },
+    foundingLocation: { "@type": "Place", name: "Cluj-Napoca, Romania" },
+    address: { "@type": "PostalAddress", addressLocality: brand.city, addressRegion: brand.region, addressCountry: brand.country, ...(brand.streetAddress ? { streetAddress: brand.streetAddress } : {}), ...(brand.postalCode ? { postalCode: brand.postalCode } : {}) },
+    ...(brand.phone ? { telephone: brand.phone } : {}),
+    ...(brand.geo ? { geo: { "@type": "GeoCoordinates", ...brand.geo } } : {}),
+    ...(brand.openingHours.length ? { openingHours: brand.openingHours } : {}),
+    ...(brand.googleBusinessProfile ? { hasMap: brand.googleBusinessProfile } : {}),
+    ...(brand.sameAs.length || brand.googleBusinessProfile ? { sameAs: [...brand.sameAs, ...(brand.googleBusinessProfile ? [brand.googleBusinessProfile] : [])] } : {}),
+    areaServed,
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: ro ? "Servicii Bloc" : "Bloc services",
+      itemListElement: services[locale].map(sv => ({
+        "@type": "Offer",
+        url: `${siteUrl}/${locale}/servicii/${sv.slug}`,
+        priceSpecification: { "@type": "PriceSpecification", minPrice: priceNum(sv.price.from), priceCurrency: "EUR" },
+        itemOffered: { "@type": "Service", "@id": `${siteUrl}/${locale}/servicii/${sv.slug}#service`, name: sv.name, description: sv.short }
+      }))
+    },
     knowsLanguage: ["ro", "en"],
     priceRange: "€€",
     contactPoint: { "@type": "ContactPoint", contactType: "sales", email: brand.email, availableLanguage: ["Romanian", "English"] },
@@ -68,7 +106,8 @@ export function websiteSchema(locale: Locale) {
     url: siteUrl,
     name: "Bloc",
     inLanguage: locale,
-    publisher: { "@id": orgId }
+    publisher: { "@id": orgId },
+    about: { "@id": orgId }
   };
 }
 

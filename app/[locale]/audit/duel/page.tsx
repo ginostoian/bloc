@@ -6,8 +6,8 @@ import { Crumbs, Faq, FinalCta } from "@/components/ui";
 import { isLocale, type Locale } from "@/lib/i18n";
 
 const meta = {
-  ro: ["Compară-ți site-ul cu concurența: duel gratuit de site-uri | Bloc", "Pune site-ul tău față în față cu al unui concurent: viteză, SEO, căutare AI, conformitate legală, securitate și încredere. Vezi exact unde te bate și unde îl bați."],
-  en: ["Compare your website with a competitor: free head-to-head audit | Bloc", "Put your site head-to-head with a competitor's: speed, SEO, AI search, legal compliance, security and trust. See exactly where they beat you and where you win."]
+  ro: ["Compară site-ul tău cu concurența, gratuit | Bloc", "Pune site-ul tău față în față cu al unui concurent: viteză, SEO, căutare AI, conformitate legală, securitate și încredere. Vezi unde câștigi și unde pierzi."],
+  en: ["Compare your website with a competitor, free | Bloc", "Put your site head-to-head with a competitor's: speed, SEO, AI search, legal compliance, security and trust. See exactly where you win and where you lose."]
 };
 
 const faqs: Record<Locale, [string, string][]> = {

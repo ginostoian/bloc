@@ -6,8 +6,8 @@ import { FinalCta, PageIntro } from "@/components/ui";
 import { isLocale, type Locale } from "@/lib/i18n";
 
 const meta = {
-  ro: ["Despre Bloc: construim, nu promitem", "Bloc este un studio din Cluj-Napoca care construiește site-uri, SEO, căutare AI și automatizări pentru afaceri din România, UK și Europa. Preț fix, termene scrise, garanții reale."],
-  en: ["About Bloc: we build, not promise", "Bloc is a Cluj-Napoca studio building websites, SEO, AI search and automation for businesses in Romania, the UK and Europe. Fixed prices, written deadlines, real guarantees."]
+  ro: ["Despre noi: studio web din Cluj-Napoca | Bloc", "Bloc e un studio web din Cluj-Napoca, condus de Gino Stoian. Construim site-uri, SEO și automatizări AI pentru firme din România, UK și Europa, cu preț fix."],
+  en: ["About us: a web studio in Cluj-Napoca | Bloc", "Bloc is a web studio in Cluj-Napoca, Romania, led by Gino Stoian. We build websites, SEO and AI automation for businesses across Romania, the UK and Europe."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

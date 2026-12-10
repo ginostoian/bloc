@@ -9,8 +9,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { startSteps } from "@/lib/content/common";
 
 const meta = {
-  ro: ["Contact: răspundem în 1 zi lucrătoare | Bloc", "Scrie-ne despre site, SEO, căutare AI, automatizări sau branding. Răspunde direct omul care lucrează la proiect, în maximum o zi lucrătoare."],
-  en: ["Contact: we reply within 1 business day | Bloc", "Message us about websites, SEO, AI search, automation or branding. The person who will work on your project replies within one business day."]
+  ro: ["Contact: cere o ofertă pentru site sau SEO | Bloc", "Scrie-ne despre site, SEO, căutare AI sau automatizări. Primești răspuns în maximum o zi lucrătoare și o ofertă fixă în 48 de ore după prima discuție."],
+  en: ["Contact: get a quote for a website or SEO | Bloc", "Message us about a website, SEO, AI search or automation. You get a reply within one business day and a fixed quote within 48 hours of our first call."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

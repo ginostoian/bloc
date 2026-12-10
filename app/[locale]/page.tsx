@@ -12,8 +12,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { homeFaqs } from "@/lib/content/common";
 
 const meta = {
-  ro: ["Bloc | Site-uri, SEO și căutare AI care aduc clienți", "Construim site-uri rapide, SEO și optimizare pentru ChatGPT și AI Overviews, cu preț fix și garanție. Site de la 2.400 €, live în 3–4 săptămâni. Audit gratuit în 30 de secunde."],
-  en: ["Bloc | Websites, SEO and AI search that bring customers", "We build fast websites, SEO and optimisation for ChatGPT and AI Overviews, with fixed prices and a guarantee. Websites from €2,400, live in 3–4 weeks. Free audit in 30 seconds."]
+  ro: ["Creare site-uri, SEO și optimizare AI în Cluj | Bloc", "Studio web din Cluj-Napoca: creare site-uri și magazine online, SEO, SEO local și optimizare pentru ChatGPT. Preț fix de la 2.400 €, live în 3–4 săptămâni."],
+  en: ["Web design, SEO and AI search agency | Bloc", "Bloc builds fast business websites and online stores, then gets you found on Google and ChatGPT. Fixed prices from €2,400, live in 3–4 weeks. Free audit."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

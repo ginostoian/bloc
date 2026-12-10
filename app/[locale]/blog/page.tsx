@@ -7,8 +7,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { posts } from "@/lib/site";
 
 const meta = {
-  ro: ["Blog: site-uri, SEO, căutare AI și automatizări | Bloc", "Articole practice despre site-uri care vând, SEO local, cum ajungi recomandat de ChatGPT și primele automatizări AI care merită făcute."],
-  en: ["Blog: websites, SEO, AI search and automation | Bloc", "Practical articles on websites that sell, local SEO, getting recommended by ChatGPT and the first AI automations worth building."]
+  ro: ["Blog despre site-uri, SEO și căutare AI | Bloc", "Articole practice despre site-uri care aduc cereri, SEO local, cum ajungi recomandat de ChatGPT și primele automatizări AI care merită făcute."],
+  en: ["Blog: websites, SEO and AI search | Bloc", "Practical articles on websites that bring enquiries, local SEO, getting recommended by ChatGPT and the first AI automations worth building."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

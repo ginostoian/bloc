@@ -7,8 +7,8 @@ import { Crumbs, Faq, FinalCta } from "@/components/ui";
 import { isLocale, type Locale } from "@/lib/i18n";
 
 const meta = {
-  ro: ["Audit gratuit de site: viteză, SEO și căutare AI în 30 de secunde | Bloc", "Verifică gratuit viteza, SEO-ul, pregătirea pentru ChatGPT și AI Overviews, securitatea și semnalele de încredere ale site-ului tău. 60+ verificări și raport PDF pe email."],
-  en: ["Free website audit: speed, SEO and AI search in 30 seconds | Bloc", "Check your site's speed, SEO, readiness for ChatGPT and AI Overviews, security and trust signals for free. 60+ checks and a PDF report by email."]
+  ro: ["Audit SEO gratuit: verifică site-ul în 30 sec | Bloc", "Verifică gratuit viteza, SEO-ul, pregătirea pentru ChatGPT și AI Overviews, securitatea și conformitatea legală a site-ului. 60+ verificări și raport PDF."],
+  en: ["Free website audit: SEO, speed and AI search | Bloc", "Check your site's speed, SEO, readiness for ChatGPT and AI Overviews, security and trust signals for free. 60+ checks and a PDF report by email."]
 };
 
 const faqs: Record<Locale, [string, string][]> = {

@@ -1,5 +1,5 @@
 import { services } from "@/lib/content/services";
-import { plans } from "@/lib/content/common";
+import { homeFaqs, plans } from "@/lib/content/common";
 import { posts } from "@/lib/site";
 import { brand, siteUrl } from "@/lib/seo";
 
@@ -19,6 +19,10 @@ export function GET() {
     "## Services",
     ...en.map(s => `- [${s.name}](${siteUrl}/en/servicii/${s.slug}): ${s.short} From ${s.price.from} per ${s.price.unit}, ${s.price.timeline}.`),
     "",
+    "## Location",
+    `- Based in Cluj-Napoca, Romania. Works remotely with clients across Romania, the UK and Europe. Invoices in RON or EUR.`,
+    `- [Web design in Cluj-Napoca](${siteUrl}/en/web-design-cluj) · [Romanian](${siteUrl}/ro/web-design-cluj)`,
+    "",
     "## Pricing",
     ...[...plans.en.projects, ...plans.en.monthly].map(p => `- ${p.name}: ${p.price} ${p.unit}. ${p.desc}`),
     `- Full pricing: ${siteUrl}/en/preturi`,
@@ -27,6 +31,9 @@ export function GET() {
     "- Deposit refunded in full if the client does not want to continue after the first stage of a project.",
     "- Every launched website scores 90+ on mobile in PageSpeed Insights, or Bloc optimises it at no cost.",
     "- SEO, local SEO and AEO plans: money back after the first month on request within 7 days.",
+    "",
+    "## Frequently asked",
+    ...homeFaqs.en.map(([q, a]) => `- ${q} ${a}`),
     "",
     "## Tools",
     `- [Free website audit](${siteUrl}/en/audit): 60+ checks across speed, SEO, AI search readiness, legal compliance (GDPR, Romanian ANPC rules, terms, company details), security, accessibility and trust, with a PDF report and a shareable score card.`,

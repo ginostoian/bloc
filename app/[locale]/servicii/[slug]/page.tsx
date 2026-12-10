@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { breadcrumbSchema, faqSchema, orgRef, pageMetadata, siteUrl, webPageSchema } from "@/lib/seo";
+import { areaServed, breadcrumbSchema, faqSchema, orgRef, pageMetadata, siteUrl, webPageSchema } from "@/lib/seo";
 import { JsonLd } from "@/components/json-ld";
 import { AuditStart } from "@/components/audit-tool";
 import { FounderNote, StartSteps, priceLabel } from "@/components/sections";
@@ -36,7 +36,8 @@ export default async function ServiceDetail({ params }: { params: Promise<{ loca
     description: s.answer[1],
     url: `${siteUrl}/${locale}${path}`,
     provider: orgRef,
-    areaServed: ["RO", "GB", "EU"],
+    areaServed,
+    category: s.group === "build" ? (ro ? "Dezvoltare web" : "Web development") : s.group === "found" ? (ro ? "Marketing de căutare" : "Search marketing") : (ro ? "Creștere și operațiuni" : "Growth and operations"),
     audience: { "@type": "BusinessAudience", name: s.fit.join("; ") },
     offers: {
       "@type": "Offer",

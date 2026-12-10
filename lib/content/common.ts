@@ -140,24 +140,30 @@ export const projects: L<Project[]> = {
 
 export const homeFaqs: L<[string, string][]> = {
   ro: [
-    ["Cât costă un site făcut de Bloc?", "Un landing page pornește de la 900 €, un site de prezentare de la 2.400 €, iar un magazin online de la 4.900 €. Toate prețurile sunt publice, iar suma finală o primești fixă, în scris, înainte să plătești ceva."],
+    ["Cât costă un site web pentru o firmă?", "Un landing page pornește de la 900 €, un site de prezentare de la 2.400 €, iar un magazin online de la 4.900 €. Toate prețurile sunt publice, iar suma finală o primești fixă, în scris, înainte să plătești ceva."],
     ["Cât durează?", "Un landing page: 10 zile lucrătoare. Un site de prezentare: 3–4 săptămâni. Un magazin online: 6–8 săptămâni. Termenele intră în contract, nu rămân simple promisiuni."],
     ["Ce se întâmplă dacă nu sunt mulțumit?", "După prima etapă vezi structura și primele texte. Dacă nu vrei să continuăm, îți returnăm avansul integral. La serviciile lunare poți cere banii înapoi după prima lună. Preferăm un client mulțumit unuia prins într-un contract."],
     ["Trebuie să știu exact ce îmi trebuie?", "Deloc. Spune-ne doar ce vinzi și unde simți că pierzi clienți sau timp. În 30 de minute stabilim împreună ce merită făcut primul și ce poate aștepta."],
     ["Al cui este site-ul după lansare?", "Al tău, integral: cod, domeniu, găzduire, conturi și conținut. Nu te legăm de noi. Dacă rămâi, să fie pentru că vrei."],
     ["Lucrați doar cu firme din România?", "Lucrăm cu firme din România, Marea Britanie și restul Europei, în română și engleză. Totul se face remote, cu întâlniri video."],
     ["Ce înseamnă că site-ul e pregătit pentru căutarea AI?", "Că asistenți ca ChatGPT, Perplexity și Google AI Overviews îl pot citi, înțelege și cita când cineva întreabă de ce oferi tu. Tehnic: conținut randat pe server, date structurate, răspunsuri directe și fișier llms.txt."],
-    ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la site-ul tău, fără account manageri și fără tichete. Orice mesaj trimis prin site ajunge la Gino, fondatorul. Răspundem în maximum o zi lucrătoare."]
+    ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la site-ul tău, fără account manageri și fără tichete. Orice mesaj trimis prin site ajunge la Gino, fondatorul. Răspundem în maximum o zi lucrătoare."],
+    ["Cum aleg o firmă de web design?", "Cere trei lucruri înainte să semnezi: prețul final în scris, termenul în contract și linkuri către site-uri live pe care le poți deschide pe telefon. Apoi întreabă cine scrie textele, al cui va fi site-ul după lansare și ce se întâmplă dacă nu ești mulțumit. La Bloc, toate răspunsurile sunt publice, chiar pe această pagină."],
+    ["Ce diferență este între SEO și AEO?", "SEO te aduce în rezultatele Google. AEO (answer engine optimisation) te face citat și recomandat în răspunsurile asistenților AI, ca ChatGPT, Perplexity și Google AI Overviews. Ambele pornesc de la aceleași baze: un site rapid, conținut clar și date structurate. Le facem separat sau împreună, în planul Creștere, la 1.400 €/lună."],
+    ["Sunteți o firmă de web design din Cluj?", "Da. Bloc este un studio din Cluj-Napoca. Lucrăm cu firme din Cluj și din toată România, dar și din Marea Britanie și restul Europei, remote, cu întâlniri video."]
   ],
   en: [
-    ["How much does a Bloc website cost?", "Landing pages start at €900, business websites at €2,400 and online stores at €4,900. Every price is public, and you get your final fixed figure in writing before you pay anything."],
+    ["How much does a business website cost?", "Landing pages start at €900, business websites at €2,400 and online stores at €4,900. Every price is public, and you get your final fixed figure in writing before you pay anything."],
     ["How long does it take?", "A landing page: 10 business days. A business website: 3–4 weeks. An online store: 6–8 weeks. Timelines go into the contract, not just into a promise."],
     ["What if I'm not happy?", "After the first stage you see the structure and first copy. If you don't want to continue, we refund your deposit in full. On monthly services you can ask for your money back after month one. We'd rather have a happy client than one stuck in a contract."],
     ["Do I need to know exactly what I need?", "Not at all. Just tell us what you sell and where you feel you're losing customers or time. In 30 minutes we'll agree what's worth doing first and what can wait."],
     ["Who owns the site after launch?", "You do, entirely: code, domain, hosting, accounts and content. We don't lock you in. If you stay, it should be because you want to."],
     ["Do you only work with Romanian businesses?", "We work with businesses in Romania, the UK and across Europe, in English and Romanian. Everything is remote, with video calls."],
     ["What does ready for AI search mean?", "That assistants like ChatGPT, Perplexity and Google AI Overviews can read, understand and cite your site when someone asks about what you offer. Technically: server-rendered content, structured data, direct answers and an llms.txt file."],
-    ["Who do I talk to during the project?", "Directly with the people working on your site, with no account managers and no tickets. Every message sent through the site reaches Gino, the founder. We reply within one business day."]
+    ["Who do I talk to during the project?", "Directly with the people working on your site, with no account managers and no tickets. Every message sent through the site reaches Gino, the founder. We reply within one business day."],
+    ["How do I choose a web design agency?", "Ask for three things before you sign: the final price in writing, the deadline in the contract and links to live sites you can open on your phone. Then ask who writes the copy, who owns the site after launch and what happens if you're not happy. At Bloc, every one of those answers is public, right on this page."],
+    ["What is the difference between SEO and AEO?", "SEO gets you into Google's results. AEO (answer engine optimisation) gets you cited and recommended in the answers of AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Both rest on the same foundations: a fast site, clear content and structured data. We do them separately or together in the Growth plan, at €1,400/month."],
+    ["Where is Bloc based?", "In Cluj-Napoca, Romania. We work with businesses across Romania, the UK and the rest of Europe, remotely, with video calls."]
   ]
 };
 
@@ -168,7 +174,10 @@ export const pricingFaqs: L<[string, string][]> = {
     ["Cum se plătește?", "Proiectele: 40% avans, 40% la aprobarea designului, 20% la lansare. Serviciile lunare: la începutul fiecărei luni, fără contract pe termen lung."],
     ["Emiteți factură?", "Da, factură fiscală pentru fiecare plată, în lei sau euro, pentru firme din România și din UE."],
     ["Pot combina servicii?", "Da. Un site nou plus 3 luni de SEO primește 10% reducere la proiect."],
-    ["De ce sunteți mai ieftini decât o agenție mare?", "Nu pentru că tăiem din calitate. Nu plătim birouri de prestigiu, account manageri sau prezentări. Folosim AI și unelte proprii ca să lucrăm mai repede, iar diferența rămâne la tine."]
+    ["De ce sunteți mai ieftini decât o agenție mare?", "Nu pentru că tăiem din calitate. Nu plătim birouri de prestigiu, account manageri sau prezentări. Folosim AI și unelte proprii ca să lucrăm mai repede, iar diferența rămâne la tine."],
+    ["Cât costă un site de prezentare în România?", "Piața e foarte largă: de la câteva sute de euro pentru un șablon adaptat până la peste 10.000 € la agențiile mari. La Bloc, un site de prezentare cu design pe măsură, texte incluse, SEO tehnic și garanția de 90+ PageSpeed pornește de la 2.400 €, preț fix, live în 3–4 săptămâni."],
+    ["Cât costă SEO pe lună?", "SEO: 900 €/lună. SEO local: 490 €/lună pentru o locație, plus 190 € pentru fiecare locație în plus. AEO: 750 €/lună. SEO și AEO împreună, în planul Creștere: 1.400 €/lună. Fără taxă de pornire și fără contract pe termen lung."],
+    ["Cât costă mentenanța unui site pe lună?", "De la 149 €/lună (Esențial), 290 € cu 3 ore de modificări incluse (Profesional) sau 490 € cu 6 ore incluse și răspuns în 2 ore (Business). Toate includ actualizări, backup zilnic, monitorizare 24/7 și securitate."]
   ],
   en: [
     ["Why fixed prices?", "Because you plan a budget, not a risk. If a project takes longer than we estimated, that cost is ours."],
@@ -176,7 +185,10 @@ export const pricingFaqs: L<[string, string][]> = {
     ["How do payments work?", "Projects: 40% deposit, 40% on design approval, 20% at launch. Monthly services: at the start of each month, no long-term contract."],
     ["Do you issue invoices?", "Yes, a proper invoice for every payment, in EUR or RON, for businesses in Romania, the UK and the EU."],
     ["Can I combine services?", "Yes. A new website plus 3 months of SEO gets 10% off the project."],
-    ["Why are you cheaper than a big agency?", "Not by cutting corners. We don't pay for prestige offices, account managers or pitch decks. We use AI and our own tools to work faster, and the savings stay with you."]
+    ["Why are you cheaper than a big agency?", "Not by cutting corners. We don't pay for prestige offices, account managers or pitch decks. We use AI and our own tools to work faster, and the savings stay with you."],
+    ["How much does a business website cost?", "The market range is wide: from a few hundred euros for an adapted template to over €10,000 at large agencies. At Bloc, a custom-designed business website with copy, technical SEO and a 90+ PageSpeed guarantee starts at €2,400, fixed, live in 3–4 weeks."],
+    ["How much does SEO cost per month?", "SEO: €900/month. Local SEO: €490/month for one location, plus €190 for each extra location. AEO: €750/month. SEO and AEO together in the Growth plan: €1,400/month. No setup fee and no long-term contract."],
+    ["How much does website maintenance cost per month?", "From €149/month (Essential), €290 with 3 hours of changes included (Professional) or €490 with 6 hours included and a 2-hour response (Business). All include updates, daily backups, 24/7 monitoring and security."]
   ]
 };
 

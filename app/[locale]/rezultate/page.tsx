@@ -7,8 +7,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { projects } from "@/lib/content/common";
 
 const meta = {
-  ro: ["Rezultate și proiecte: site-uri live construite de Bloc", "Clinici, branduri de produse, renovări în UK: vezi site-urile live construite de Bloc și problema pe care a rezolvat-o fiecare."],
-  en: ["Results and projects: live websites built by Bloc", "Clinics, product brands, UK home renovation: see the live websites Bloc built and the problem each one solved."]
+  ro: ["Portofoliu web design: site-uri live | Bloc", "Vezi site-urile live făcute de Bloc pentru clinici, branduri de produse și o firmă de renovări din UK, plus problema pe care a rezolvat-o fiecare."],
+  en: ["Web design portfolio: live client websites | Bloc", "See the live websites Bloc built for clinics, a product brand and a UK renovation company, plus the problem each one solved."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

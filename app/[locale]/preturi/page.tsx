@@ -7,8 +7,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { plans, pricingFaqs } from "@/lib/content/common";
 
 const meta = {
-  ro: ["Prețuri: site de la 2.400 €, SEO de la 900 €/lună | Bloc", "Prețuri publice și fixe: landing page 900 €, site de prezentare 2.400 €, magazin online 4.900 €, SEO 900 €/lună, mentenanță de la 149 €/lună. Fără costuri ascunse."],
-  en: ["Pricing: websites from €2,400, SEO from €900/month | Bloc", "Public, fixed prices: landing page €900, business website €2,400, online store €4,900, SEO €900/month, maintenance from €149/month. No hidden costs."]
+  ro: ["Cât costă un site? Prețuri fixe de la 900 € | Bloc", "Prețuri publice și fixe: landing page 900 €, site de prezentare 2.400 €, magazin online 4.900 €, SEO 900 €/lună, mentenanță 149 €/lună. Fără costuri ascunse."],
+  en: ["Website cost: fixed prices from €900 | Bloc", "Public, fixed prices: landing page €900, business website €2,400, online store €4,900, SEO €900/month, maintenance from €149/month. No hidden costs."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

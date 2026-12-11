@@ -150,7 +150,7 @@ export const homeFaqs: L<[string, string][]> = {
     ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la site-ul tău, fără account manageri și fără tichete. Orice mesaj trimis prin site ajunge la Gino, fondatorul. Răspundem în maximum o zi lucrătoare."],
     ["Cum aleg o firmă de web design?", "Cere trei lucruri înainte să semnezi: prețul final în scris, termenul în contract și linkuri către site-uri live pe care le poți deschide pe telefon. Apoi întreabă cine scrie textele, al cui va fi site-ul după lansare și ce se întâmplă dacă nu ești mulțumit. La Bloc, toate răspunsurile sunt publice, chiar pe această pagină."],
     ["Ce diferență este între SEO și AEO?", "SEO te aduce în rezultatele Google. AEO (answer engine optimisation) te face citat și recomandat în răspunsurile asistenților AI, ca ChatGPT, Perplexity și Google AI Overviews. Ambele pornesc de la aceleași baze: un site rapid, conținut clar și date structurate. Le facem separat sau împreună, în planul Creștere, la 1.400 €/lună."],
-    ["Sunteți o firmă de web design din Cluj?", "Da. Bloc este un studio din Cluj-Napoca. Lucrăm cu firme din Cluj și din toată România, dar și din Marea Britanie și restul Europei, remote, cu întâlniri video."]
+    ["Unde lucrați?", "Bloc este un studio din România. Lucrăm cu firme din toată țara, din Marea Britanie și din restul Europei, remote, cu întâlniri video."]
   ],
   en: [
     ["How much does a business website cost?", "Landing pages start at €900, business websites at €2,400 and online stores at €4,900. Every price is public, and you get your final fixed figure in writing before you pay anything."],
@@ -163,7 +163,7 @@ export const homeFaqs: L<[string, string][]> = {
     ["Who do I talk to during the project?", "Directly with the people working on your site, with no account managers and no tickets. Every message sent through the site reaches Gino, the founder. We reply within one business day."],
     ["How do I choose a web design agency?", "Ask for three things before you sign: the final price in writing, the deadline in the contract and links to live sites you can open on your phone. Then ask who writes the copy, who owns the site after launch and what happens if you're not happy. At Bloc, every one of those answers is public, right on this page."],
     ["What is the difference between SEO and AEO?", "SEO gets you into Google's results. AEO (answer engine optimisation) gets you cited and recommended in the answers of AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Both rest on the same foundations: a fast site, clear content and structured data. We do them separately or together in the Growth plan, at €1,400/month."],
-    ["Where is Bloc based?", "In Cluj-Napoca, Romania. We work with businesses across Romania, the UK and the rest of Europe, remotely, with video calls."]
+    ["Where is Bloc based?", "In Romania. We work with businesses across Romania, the UK and the rest of Europe, remotely, with video calls."]
   ]
 };
 
@@ -197,14 +197,14 @@ export const ui = {
     nav: [["Servicii", "/servicii"], ["Prețuri", "/preturi"], ["Rezultate", "/rezultate"], ["Despre", "/despre"], ["Blog", "/blog"], ["Contact", "/contact"]] as [string, string][],
     cta: "Audit gratuit", read: "Citește articolul",
     categories: { all: "Toate", web: "Web", seo: "SEO", ai: "AI" },
-    footer: "Site-uri, SEO, căutare AI și automatizări pentru afaceri care vor clienți, nu complimente. Cluj-Napoca, pentru România, UK și Europa.",
+    footer: "Site-uri, SEO, căutare AI și automatizări pentru afaceri care vor clienți, nu complimente. Din România, pentru clienți din toată Europa.",
     tagline: "Construim, nu promitem."
   },
   en: {
     nav: [["Services", "/servicii"], ["Pricing", "/preturi"], ["Results", "/rezultate"], ["About", "/despre"], ["Blog", "/blog"], ["Contact", "/contact"]] as [string, string][],
     cta: "Free audit", read: "Read article",
     categories: { all: "All", web: "Web", seo: "SEO", ai: "AI" },
-    footer: "Websites, SEO, AI search and automation for businesses that want customers, not compliments. Based in Cluj-Napoca, working across Romania, the UK and Europe.",
+    footer: "Websites, SEO, AI search and automation for businesses that want customers, not compliments. Based in Romania, working with clients across Europe and the UK.",
     tagline: "We build, not promise."
   }
 };

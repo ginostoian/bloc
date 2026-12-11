@@ -12,7 +12,7 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { homeFaqs } from "@/lib/content/common";
 
 const meta = {
-  ro: ["Creare site-uri, SEO și optimizare AI în Cluj | Bloc", "Studio web din Cluj-Napoca: creare site-uri și magazine online, SEO, SEO local și optimizare pentru ChatGPT. Preț fix de la 2.400 €, live în 3–4 săptămâni."],
+  ro: ["Creare site-uri, SEO și optimizare AI în România | Bloc", "Studio web din România: creare site-uri și magazine online, SEO, SEO local și optimizare pentru ChatGPT. Preț fix de la 2.400 €, live în 3–4 săptămâni."],
   en: ["Web design, SEO and AI search agency | Bloc", "Bloc builds fast business websites and online stores, then gets you found on Google and ChatGPT. Fixed prices from €2,400, live in 3–4 weeks. Free audit."]
 };
 

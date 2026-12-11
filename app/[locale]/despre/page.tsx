@@ -6,8 +6,8 @@ import { FinalCta, PageIntro } from "@/components/ui";
 import { isLocale, type Locale } from "@/lib/i18n";
 
 const meta = {
-  ro: ["Despre noi: studio web din Cluj-Napoca | Bloc", "Bloc e un studio web din Cluj-Napoca, condus de Gino Stoian. Construim site-uri, SEO și automatizări AI pentru firme din România, UK și Europa, cu preț fix."],
-  en: ["About us: a web studio in Cluj-Napoca | Bloc", "Bloc is a web studio in Cluj-Napoca, Romania, led by Gino Stoian. We build websites, SEO and AI automation for businesses across Romania, the UK and Europe."]
+  ro: ["Despre noi: studio web din România | Bloc", "Bloc e un studio web din România, condus de Gino Stoian. Construim site-uri, SEO și automatizări AI pentru firme din România, UK și Europa, cu preț fix."],
+  en: ["About us: a web studio in Romania | Bloc", "Bloc is a web studio in Romania, led by Gino Stoian. We build websites, SEO and AI automation for businesses across Romania, the UK and Europe."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -31,7 +31,7 @@ export default async function About({ params }: { params: Promise<{ locale: stri
   ];
   return <>
     <JsonLd locale={locale} nodes={[webPageSchema(locale, "/despre", meta[locale][0], meta[locale][1], "AboutPage"), founder, breadcrumbSchema(locale, [[ro ? "Despre" : "About", "/despre"]])]} />
-    <PageIntro locale={locale} crumbs={[[ro ? "Despre" : "About"]]} title={ro ? "Construim, nu promitem." : "We build, not promise."} accent={ro ? "Construim" : "build"} text={ro ? "Bloc există pentru afacerile care au nevoie de un partener care înțelege vânzarea, nu doar codul. Suntem un studio mic din Cluj-Napoca, cu clienți în România, Marea Britanie și Europa. Lucrăm direct, repede și cu prețul pe masă." : "Bloc exists for businesses that need a partner who understands selling, not just code. We are a small studio in Cluj-Napoca with clients in Romania, the UK and Europe. We work directly, quickly and with the price on the table."}>
+    <PageIntro locale={locale} crumbs={[[ro ? "Despre" : "About"]]} title={ro ? "Construim, nu promitem." : "We build, not promise."} accent={ro ? "Construim" : "build"} text={ro ? "Bloc există pentru afacerile care au nevoie de un partener care înțelege vânzarea, nu doar codul. Suntem un studio mic din România, cu clienți în toată țara, în Marea Britanie și în Europa. Lucrăm direct, repede și cu prețul pe masă." : "Bloc exists for businesses that need a partner who understands selling, not just code. We are a small studio in Romania with clients across the country, the UK and Europe. We work directly, quickly and with the price on the table."}>
       <StatStrip locale={locale} />
     </PageIntro>
 

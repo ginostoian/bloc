@@ -7,8 +7,6 @@ export const brand = {
   name: "Bloc",
   email: "salut@bloc.ro",
   founder: "Gino Stoian",
-  city: "Cluj-Napoca",
-  region: "Cluj",
   country: "RO",
   areaServed: ["RO", "GB", "DE", "AT", "NL", "IE", "EU"],
   /*
@@ -18,7 +16,7 @@ export const brand = {
    */
   phone: "",            // e.g. "+40 7xx xxx xxx"
   streetAddress: "",    // e.g. "Strada Exemplu 1"
-  postalCode: "",       // e.g. "400000"
+  postalCode: "",       // e.g. "000000"
   geo: null as null | { latitude: number; longitude: number },
   openingHours: [] as string[], // e.g. ["Mo-Fr 09:00-18:00"]
   googleBusinessProfile: "",    // the share link of the Google Business Profile
@@ -26,9 +24,8 @@ export const brand = {
 };
 
 const countryNames: Record<string, string> = { RO: "Romania", GB: "United Kingdom", DE: "Germany", AT: "Austria", NL: "Netherlands", IE: "Ireland" };
-/** Where Bloc works: its home city first (local SEO), then the countries it serves. */
+/** Where Bloc works: Romania first, then the other countries it serves. No city on purpose. */
 export const areaServed = [
-  { "@type": "City", name: "Cluj-Napoca", containedInPlace: { "@type": "AdministrativeArea", name: "Cluj" } },
   ...brand.areaServed.map(c => c === "EU" ? { "@type": "Place", name: "European Union" } : { "@type": "Country", name: countryNames[c], identifier: c })
 ];
 
@@ -74,8 +71,8 @@ export function organizationSchema(locale: Locale) {
       : "Bloc builds fast websites, SEO, AI search optimisation and AI automation for businesses in Romania, the UK and Europe. Fixed prices, written timelines and a first-stage guarantee.",
     slogan: ro ? "Construim, nu promitem." : "We build, not promise.",
     founder: { "@type": "Person", "@id": `${siteUrl}/#founder`, name: brand.founder, jobTitle: "Founder" },
-    foundingLocation: { "@type": "Place", name: "Cluj-Napoca, Romania" },
-    address: { "@type": "PostalAddress", addressLocality: brand.city, addressRegion: brand.region, addressCountry: brand.country, ...(brand.streetAddress ? { streetAddress: brand.streetAddress } : {}), ...(brand.postalCode ? { postalCode: brand.postalCode } : {}) },
+    foundingLocation: { "@type": "Country", name: "Romania" },
+    address: { "@type": "PostalAddress", addressCountry: brand.country, ...(brand.streetAddress ? { streetAddress: brand.streetAddress } : {}), ...(brand.postalCode ? { postalCode: brand.postalCode } : {}) },
     ...(brand.phone ? { telephone: brand.phone } : {}),
     ...(brand.geo ? { geo: { "@type": "GeoCoordinates", ...brand.geo } } : {}),
     ...(brand.openingHours.length ? { openingHours: brand.openingHours } : {}),

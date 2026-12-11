@@ -33,7 +33,7 @@ export default async function Contact({ params }: { params: Promise<{ locale: st
         <div className="panel">
           <div className="meta">{ro ? "Direct" : "Directly"}</div>
           <p className="body"><a className="ink" href={`mailto:${brand.email}`}>{brand.email}</a></p>
-          <p className="body">Cluj-Napoca · {ro ? "România" : "Romania"} · {ro ? "Lucrăm remote cu clienți din RO, UK și UE" : "Working remotely with clients in RO, the UK and the EU"}</p>
+          <p className="body">{ro ? "România" : "Romania"} · {ro ? "Lucrăm remote cu clienți din RO, UK și UE" : "Working remotely with clients in RO, the UK and the EU"}</p>
           <p className="body">{ro ? "Luni–Vineri, 9:00–18:00 (EET)" : "Monday–Friday, 9:00–18:00 (EET)"}</p>
         </div>
         <div className="panel">

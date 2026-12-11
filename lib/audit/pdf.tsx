@@ -303,7 +303,7 @@ function ReportDocument({ r, name, locale }: { r: AuditResult; name: string; loc
         <View style={{ position: "absolute", right: 48, bottom: 70 }}><Mark size={84} color={C.k} /></View>
         <View style={{ position: "absolute", left: 48, right: 48, bottom: 36, flexDirection: "row", justifyContent: "space-between" }}>
           <Text style={[s.meta, { color: C.k }]}>bloc.ro · salut@bloc.ro</Text>
-          <Text style={[s.meta, { color: C.k }]}>Cluj-Napoca · {ro ? "România" : "Romania"}</Text>
+          <Text style={[s.meta, { color: C.k }]}>{ro ? "România · Europa" : "Romania · Europe"}</Text>
         </View>
       </Page>
     </Document>

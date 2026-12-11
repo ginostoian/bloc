@@ -3,6 +3,9 @@ const nextConfig = {
   typedRoutes: false,
   serverExternalPackages: ["@react-pdf/renderer"],
   outputFileTracingIncludes: { "/api/audit/report": ["./assets/fonts/**"], "/api/audit/card/[token]": ["./assets/fonts/**"] },
+  async redirects() {
+    return [{ source: "/:locale(ro|en)/web-design-cluj", destination: "/:locale/web-design-romania", permanent: true }];
+  },
   async headers() {
     return [{
       source: "/:path*",

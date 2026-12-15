@@ -7,8 +7,8 @@ import { isLocale, type Locale } from "@/lib/i18n";
 import { plans, pricingFaqs } from "@/lib/content/common";
 
 const meta = {
-  ro: ["Cât costă un site? Prețuri fixe de la 400 € | Bloc", "Prețuri publice și fixe: landing page 400 €, site de prezentare 900 €, magazin online 3.000 €, SEO 690 €/lună, mentenanță de la 69 €/lună. Fără costuri ascunse."],
-  en: ["Website cost: fixed prices from €400 | Bloc", "Public, fixed prices: landing page €400, business website €900, online store €3,000, SEO €690/month, maintenance from €69/month. No hidden costs."]
+  ro: ["Cât costă un site? Prețuri fixe de la 400 € | Bloc", "Prețuri publice, de pornire: landing page de la 400 €, site de prezentare de la 900 €, magazin online de la 3.000 €, SEO de la 690 €/lună, mentenanță de la 69 €/lună. Ofertă fixă în scris."],
+  en: ["Website cost: fixed prices from €400 | Bloc", "Public starting prices: landing page from €400, business website from €900, online store from €3,000, SEO from €690/month, maintenance from €69/month. Fixed quote in writing."]
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -20,10 +20,10 @@ const num = (p: string) => Number(p.replace(/[^\d]/g, ""));
 
 export default async function Pricing({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params; const locale: Locale = isLocale(raw) ? raw : "ro"; const ro = locale === "ro"; const p = plans[locale];
-  const catalog = { "@type": "OfferCatalog", name: ro ? "Prețuri Bloc" : "Bloc pricing", url: `${siteUrl}/${locale}/preturi`, itemListElement: [...p.projects, ...p.monthly].map(x => ({ "@type": "Offer", name: x.name, description: x.desc, price: num(x.price), priceCurrency: "EUR", seller: orgRef, url: `${siteUrl}/${locale}/servicii/${x.service}` })) };
+  const catalog = { "@type": "OfferCatalog", name: ro ? "Prețuri Bloc" : "Bloc pricing", url: `${siteUrl}/${locale}/preturi`, itemListElement: [...p.projects, ...p.monthly].map(x => ({ "@type": "Offer", name: x.name, description: x.desc, priceCurrency: "EUR", priceSpecification: { "@type": "PriceSpecification", minPrice: num(x.price), priceCurrency: "EUR" }, seller: orgRef, url: `${siteUrl}/${locale}/servicii/${x.service}` })) };
   return <>
     <JsonLd locale={locale} nodes={[webPageSchema(locale, "/preturi", meta[locale][0], meta[locale][1]), catalog, faqSchema(pricingFaqs[locale]), breadcrumbSchema(locale, [[ro ? "Prețuri" : "Pricing", "/preturi"]])]} />
-    <PageIntro locale={locale} crumbs={[[ro ? "Prețuri" : "Pricing"]]} title={ro ? "Prețuri fixe. Publice. Fără surprize." : "Fixed prices. Public. No surprises."} accent={ro ? "Publice." : "Public."} text={ro ? "Majoritatea agențiilor îți spun prețul abia după trei call-uri. Noi îl punem aici, ca să poți decide în liniște. Suma finală o primești în scris înainte să începem și nu se schimbă pe parcurs." : "Most agencies only tell you the price after three calls. We put it right here, so you can decide in your own time. You get the final figure in writing before we start, and it does not change along the way."} />
+    <PageIntro locale={locale} crumbs={[[ro ? "Prețuri" : "Pricing"]]} title={ro ? "Prețuri fixe. Publice. Fără surprize." : "Fixed prices. Public. No surprises."} accent={ro ? "Publice." : "Public."} text={ro ? "Majoritatea agențiilor îți spun prețul abia după trei call-uri. Noi punem aici prețul de pornire, ca să poți decide în liniște. Suma exactă depinde de mărimea și complexitatea site-ului: o primești în scris înainte să începem și nu se schimbă pe parcurs." : "Most agencies only tell you the price after three calls. We put the starting price right here, so you can decide in your own time. The exact figure depends on the size and complexity of your site: you get it in writing before we start, and it does not change along the way."} />
     <section className="shell section-tight" style={{ paddingTop: 0 }}>
       <div className="meta eyebrow">{ro ? "Proiecte, plătite o singură dată" : "Projects, paid once"}</div>
       <div className="plan-grid" style={{ marginTop: 24 }}>{p.projects.map(x => <PlanCard key={x.name} plan={x} locale={locale} />)}</div>

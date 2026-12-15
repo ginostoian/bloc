@@ -42,7 +42,7 @@ export function ServiceGroups({ locale }: { locale: Locale }) {
 
 export function PlanCard({ plan, locale }: { plan: Plan; locale: Locale }) {
   const ro = locale === "ro";
-  return <article className={`offer-card ${plan.featured ? "featured" : ""}`}>{plan.featured ? <div className="badge">{ro ? "Cel mai ales" : "Most chosen"}</div> : null}<div className="meta accent">{plan.name}</div><strong className="price">{plan.price}<span>{plan.unit}</span></strong><p>{plan.desc}</p><ul>{plan.points.map(p => <li key={p}>{p}</li>)}</ul><Link className={plan.featured ? "btn" : "btn btn-outline"} href={`/${locale}/servicii/${plan.service}`}>{ro ? "Vezi ce include" : "See what's included"} →</Link></article>;
+  return <article className={`offer-card ${plan.featured ? "featured" : ""}`}>{plan.featured ? <div className="badge">{ro ? "Cel mai ales" : "Most chosen"}</div> : null}<div className="meta accent">{plan.name}</div><strong className="price"><span>{ro ? "de la" : "from"}</span>{plan.price}<span>{plan.unit}</span></strong><p>{plan.desc}</p><ul>{plan.points.map(p => <li key={p}>{p}</li>)}</ul><Link className={plan.featured ? "btn" : "btn btn-outline"} href={`/${locale}/servicii/${plan.service}`}>{ro ? "Vezi ce include" : "See what's included"} →</Link></article>;
 }
 
 export function PricingTeaser({ locale }: { locale: Locale }) {

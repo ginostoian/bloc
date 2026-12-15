@@ -41,12 +41,13 @@ export default async function ServiceDetail({ params }: { params: Promise<{ loca
     audience: { "@type": "BusinessAudience", name: s.fit.join("; ") },
     offers: {
       "@type": "Offer",
-      price: priceNumber(s.price.from),
       priceCurrency: "EUR",
       availability: "https://schema.org/InStock",
       url: `${siteUrl}/${locale}${path}`,
       description: s.price.note,
-      ...(recurring ? { priceSpecification: { "@type": "UnitPriceSpecification", price: priceNumber(s.price.from), priceCurrency: "EUR", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } } } : {})
+      priceSpecification: recurring
+        ? { "@type": "UnitPriceSpecification", minPrice: priceNumber(s.price.from), priceCurrency: "EUR", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } }
+        : { "@type": "PriceSpecification", minPrice: priceNumber(s.price.from), priceCurrency: "EUR" }
     },
     hasOfferCatalog: { "@type": "OfferCatalog", name: ro ? "Ce include" : "What is included", itemListElement: s.deliverables.map(([n, d]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n, description: d } })) }
   };
@@ -101,7 +102,7 @@ export default async function ServiceDetail({ params }: { params: Promise<{ loca
       <div className="shell split">
         <div>
           <div className="meta eyebrow">{ro ? "Preț" : "Price"}</div>
-          <h2 className="display-sm" style={{ margin: "18px 0" }}>{s.price.from} <span className="muted">/ {s.price.unit}</span></h2>
+          <h2 className="display-sm" style={{ margin: "18px 0" }}><span className="muted">{ro ? "de la" : "from"}</span> {s.price.from} <span className="muted">/ {s.price.unit}</span></h2>
           <p className="lead">{s.price.note}</p>
           <p className="body anchor-note">{s.price.anchor}</p>
           <div className="cta-row" style={{ marginTop: 26 }}><Link className="btn" href={`/${locale}/contact?topic=${s.slug}`}>{ro ? "Cere oferta fixă" : "Get a fixed quote"} →</Link><Link className="btn btn-outline" href={`/${locale}/preturi`}>{ro ? "Toate prețurile" : "All pricing"}</Link></div>

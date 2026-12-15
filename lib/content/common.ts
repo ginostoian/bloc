@@ -149,7 +149,7 @@ export const homeFaqs: L<[string, string][]> = {
     ["Ce înseamnă că site-ul e pregătit pentru căutarea AI?", "Că asistenți ca ChatGPT, Perplexity și Google AI Overviews îl pot citi, înțelege și cita când cineva întreabă de ce oferi tu. Tehnic: conținut randat pe server, date structurate, răspunsuri directe și fișier llms.txt."],
     ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la site-ul tău, fără account manageri și fără tichete. Orice mesaj trimis prin site ajunge la Gino, fondatorul. Răspundem în maximum o zi lucrătoare."],
     ["Cum aleg o firmă de web design?", "Cere trei lucruri înainte să semnezi: prețul final în scris, termenul în contract și linkuri către site-uri live pe care le poți deschide pe telefon. Apoi întreabă cine scrie textele, al cui va fi site-ul după lansare și ce se întâmplă dacă nu ești mulțumit. La Bloc, toate răspunsurile sunt publice, chiar pe această pagină."],
-    ["Ce diferență este între SEO și AEO?", "SEO te aduce în rezultatele Google. AEO (answer engine optimisation) te face citat și recomandat în răspunsurile asistenților AI, ca ChatGPT, Perplexity și Google AI Overviews. Ambele pornesc de la aceleași baze: un site rapid, conținut clar și date structurate. Le facem separat sau împreună, în planul Creștere, la 990 €/lună."],
+    ["Ce diferență este între SEO și AEO?", "SEO te aduce în rezultatele Google. AEO (answer engine optimisation) te face citat și recomandat în răspunsurile asistenților AI, ca ChatGPT, Perplexity și Google AI Overviews. Ambele pornesc de la aceleași baze: un site rapid, conținut clar și date structurate. Le facem separat sau împreună, în planul Creștere, de la 990 €/lună."],
     ["Unde lucrați?", "Bloc este un studio din România. Lucrăm cu firme din toată țara, din Marea Britanie și din restul Europei, remote, cu întâlniri video."]
   ],
   en: [
@@ -162,7 +162,7 @@ export const homeFaqs: L<[string, string][]> = {
     ["What does ready for AI search mean?", "That assistants like ChatGPT, Perplexity and Google AI Overviews can read, understand and cite your site when someone asks about what you offer. Technically: server-rendered content, structured data, direct answers and an llms.txt file."],
     ["Who do I talk to during the project?", "Directly with the people working on your site, with no account managers and no tickets. Every message sent through the site reaches Gino, the founder. We reply within one business day."],
     ["How do I choose a web design agency?", "Ask for three things before you sign: the final price in writing, the deadline in the contract and links to live sites you can open on your phone. Then ask who writes the copy, who owns the site after launch and what happens if you're not happy. At Bloc, every one of those answers is public, right on this page."],
-    ["What is the difference between SEO and AEO?", "SEO gets you into Google's results. AEO (answer engine optimisation) gets you cited and recommended in the answers of AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Both rest on the same foundations: a fast site, clear content and structured data. We do them separately or together in the Growth plan, at €990/month."],
+    ["What is the difference between SEO and AEO?", "SEO gets you into Google's results. AEO (answer engine optimisation) gets you cited and recommended in the answers of AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Both rest on the same foundations: a fast site, clear content and structured data. We do them separately or together in the Growth plan, from €990/month."],
     ["Where is Bloc based?", "In Romania. We work with businesses across Romania, the UK and the rest of Europe, remotely, with video calls."]
   ]
 };
@@ -176,8 +176,8 @@ export const pricingFaqs: L<[string, string][]> = {
     ["Pot combina servicii?", "Da. Un site nou plus 3 luni de SEO primește 10% reducere la proiect."],
     ["De ce sunteți mai ieftini decât o agenție mare?", "Nu pentru că tăiem din calitate. Nu plătim birouri de prestigiu, account manageri sau prezentări. Folosim AI și unelte proprii ca să lucrăm mai repede, iar diferența rămâne la tine."],
     ["Cât costă un site de prezentare în România?", "Piața e foarte largă: de la câteva sute de euro pentru un șablon adaptat până la peste 10.000 € la agențiile mari. La Bloc, un site de prezentare cu design pe măsură, texte incluse, SEO tehnic și garanția de 90+ PageSpeed pornește de la 900 €, preț fix, live în 3–4 săptămâni."],
-    ["Cât costă SEO pe lună?", "SEO: 690 €/lună. SEO local: 290 €/lună pentru o locație, plus 109 € pentru fiecare locație în plus. AEO: de la 490 €/lună. SEO și AEO împreună, în planul Creștere: 990 €/lună. Fără taxă de pornire și fără contract pe termen lung."],
-    ["Cât costă mentenanța unui site pe lună?", "De la 69 €/lună (Esențial), 180 € cu 3 ore de modificări incluse (Profesional) sau 420 € cu 6 ore incluse și răspuns în 2 ore (Business). Toate includ actualizări, backup zilnic, monitorizare 24/7 și securitate."]
+    ["Cât costă SEO pe lună?", "SEO: de la 690 €/lună. SEO local: de la 290 €/lună pentru o locație, plus de la 109 € pentru fiecare locație în plus. AEO: de la 490 €/lună. SEO și AEO împreună, în planul Creștere: de la 990 €/lună. Fără taxă de pornire și fără contract pe termen lung."],
+    ["Cât costă mentenanța unui site pe lună?", "De la 69 €/lună (Esențial), de la 180 € cu 3 ore de modificări incluse (Profesional) sau de la 420 € cu 6 ore incluse și răspuns în 2 ore (Business). Toate includ actualizări, backup zilnic, monitorizare 24/7 și securitate."]
   ],
   en: [
     ["Why fixed prices?", "Because you plan a budget, not a risk. If a project takes longer than we estimated, that cost is ours."],
@@ -187,8 +187,8 @@ export const pricingFaqs: L<[string, string][]> = {
     ["Can I combine services?", "Yes. A new website plus 3 months of SEO gets 10% off the project."],
     ["Why are you cheaper than a big agency?", "Not by cutting corners. We don't pay for prestige offices, account managers or pitch decks. We use AI and our own tools to work faster, and the savings stay with you."],
     ["How much does a business website cost?", "The market range is wide: from a few hundred euros for an adapted template to over €10,000 at large agencies. At Bloc, a custom-designed business website with copy, technical SEO and a 90+ PageSpeed guarantee starts at €900, fixed, live in 3–4 weeks."],
-    ["How much does SEO cost per month?", "SEO: €690/month. Local SEO: €290/month for one location, plus €109 for each extra location. AEO: from €490/month. SEO and AEO together in the Growth plan: €990/month. No setup fee and no long-term contract."],
-    ["How much does website maintenance cost per month?", "From €69/month (Essential), €180 with 3 hours of changes included (Professional) or €420 with 6 hours included and a 2-hour response (Business). All include updates, daily backups, 24/7 monitoring and security."]
+    ["How much does SEO cost per month?", "SEO: from €690/month. Local SEO: from €290/month for one location, plus from €109 for each extra location. AEO: from €490/month. SEO and AEO together in the Growth plan: from €990/month. No setup fee and no long-term contract."],
+    ["How much does website maintenance cost per month?", "From €69/month (Essential), from €180 with 3 hours of changes included (Professional) or from €420 with 6 hours included and a 2-hour response (Business). All include updates, daily backups, 24/7 monitoring and security."]
   ]
 };
 

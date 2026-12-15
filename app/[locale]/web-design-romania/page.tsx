@@ -60,7 +60,7 @@ export default async function WebDesignRomania({ params }: { params: Promise<{ l
     <section className="shell section-tight" style={{ paddingTop: 0 }}>
       <div className="answer-box">
         <h2>{ro ? "Cât costă un site în România?" : "How much does a website cost in Romania?"}</h2>
-        <p>{ro ? "Un site de prezentare făcut de Bloc pornește de la 900 €, preț fix, cu texte, SEO tehnic și 90+ PageSpeed garantat, live în 3–4 săptămâni. Un landing page pornește de la 400 €, un magazin online de la 3.000 €, iar SEO local pentru Google Maps de la 290 €/lună." : "A Bloc business website starts at €900, fixed, with copy, technical SEO and a guaranteed 90+ PageSpeed score, live in 3–4 weeks. A landing page starts at €400, an online store at €3,000 and local SEO for Google Maps at €290/month."}</p>
+        <p>{ro ? "Un site de prezentare făcut de Bloc pornește de la 900 €, preț fix, cu texte, SEO tehnic și 90+ PageSpeed garantat, live în 3–4 săptămâni. Un landing page pornește de la 400 €, un magazin online de la 3.000 €, iar SEO local pentru Google Maps de la 290 €/lună." : "A Bloc business website starts at €900, fixed, with copy, technical SEO and a guaranteed 90+ PageSpeed score, live in 3–4 weeks. A landing page starts at €400, an online store at €3,000 and local SEO for Google Maps from €290/month."}</p>
       </div>
     </section>
 

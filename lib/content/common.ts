@@ -91,32 +91,32 @@ export type Plan = { name: string; price: string; unit: string; desc: string; po
 export const plans: L<{ projects: Plan[]; monthly: Plan[] }> = {
   ro: {
     projects: [
-      { name: "Landing page", price: "900 €", unit: "o dată", desc: "O pagină pentru o ofertă sau o campanie. Live în 10 zile lucrătoare.", points: ["Copy persuasiv", "Design și dezvoltare", "Măsurare completă", "Variantă de test A/B"], service: "landing-pages" },
-      { name: "Site de prezentare", price: "2.400 €", unit: "o dată", desc: "Până la 8 pagini, texte incluse, gata pentru Google și AI. Live în 3–4 săptămâni.", points: ["Texte RO + EN", "Design pe măsură", "SEO tehnic și schema", "90+ PageSpeed garantat"], service: "web-development", featured: true },
-      { name: "Magazin online", price: "4.900 €", unit: "o dată", desc: "Până la 200 de produse, plăți, facturare și curierat. Live în 6–8 săptămâni.", points: ["Checkout pe o pagină", "Integrări RO incluse", "SEO pentru produse", "60 de zile de suport"], service: "magazine-online" },
-      { name: "Branding", price: "1.800 €", unit: "o dată", desc: "Poziționare, identitate completă și ghid de brand. Gata în 3 săptămâni.", points: ["Mesaje și voce", "Logo și identitate", "6 șabloane", "Toate fișierele sursă"], service: "branding-design" },
+      { name: "Landing page", price: "400 €", unit: "o dată", desc: "O pagină pentru o ofertă sau o campanie. Live în 10 zile lucrătoare.", points: ["Copy persuasiv", "Design și dezvoltare", "Măsurare completă", "Variantă de test A/B"], service: "landing-pages" },
+      { name: "Site de prezentare", price: "900 €", unit: "o dată", desc: "Până la 6 pagini, texte incluse, gata pentru Google și AI. Live în 3–4 săptămâni.", points: ["Texte RO + EN", "Design pe măsură", "SEO tehnic și schema", "90+ PageSpeed garantat"], service: "web-development", featured: true },
+      { name: "Magazin online", price: "3.000 €", unit: "o dată", desc: "Până la 100 de produse, plăți, facturare și curierat. Live în 6–8 săptămâni.", points: ["Checkout pe o pagină", "Integrări RO incluse", "SEO pentru produse", "60 de zile de suport"], service: "magazine-online" },
+      { name: "Branding", price: "500 €", unit: "o dată", desc: "Poziționare, identitate completă și ghid de brand. Gata în 3 săptămâni.", points: ["Mesaje și voce", "Logo și identitate", "6 șabloane", "Toate fișierele sursă"], service: "branding-design" },
       { name: "Pilot AI", price: "1.900 €", unit: "o dată", desc: "O automatizare în producție în 3 săptămâni, cu economie de timp măsurată.", points: ["Audit de procese", "Integrare cu ce ai", "Control uman", "Garanția celor 5 ore"], service: "ai-automatizari" }
     ],
     monthly: [
-      { name: "Îngrijire", price: "149 €", unit: "/ lună", desc: "Site sigur, rapid și mereu online.", points: ["Actualizări și backup zilnic", "Monitorizare 24/7", "Răspuns în 4 ore lucrătoare"], service: "mentenanta" },
-      { name: "SEO local", price: "490 €", unit: "/ lună", desc: "Primele trei rezultate în Google Maps.", points: ["Google Business Profile", "Sistem de recenzii", "Pagini locale"], service: "seo-local" },
-      { name: "SEO", price: "900 €", unit: "/ lună", desc: "5 îmbunătățiri publicate pe săptămână.", points: ["Până la 8 articole pe lună", "Reparații tehnice", "Raport în fiecare luni"], service: "seo" },
-      { name: "Creștere", price: "1.400 €", unit: "/ lună", desc: "SEO + căutare AI, într-un singur plan.", points: ["Tot ce include SEO", "Monitorizare în 5 asistenți AI", "Optimizare de conversie lunară"], service: "aeo-geo", featured: true }
+      { name: "Îngrijire", price: "69 €", unit: "/ lună", desc: "Site sigur, rapid și mereu online.", points: ["Actualizări și backup zilnic", "Monitorizare 24/7", "Răspuns în 4 ore lucrătoare"], service: "mentenanta" },
+      { name: "SEO local", price: "290 €", unit: "/ lună", desc: "Primele trei rezultate în Google Maps.", points: ["Google Business Profile", "Sistem de recenzii", "Pagini locale"], service: "seo-local" },
+      { name: "SEO", price: "690 €", unit: "/ lună", desc: "5 îmbunătățiri publicate pe săptămână.", points: ["Până la 8 articole pe lună", "Reparații tehnice", "Raport în fiecare luni"], service: "seo" },
+      { name: "Creștere", price: "990 €", unit: "/ lună", desc: "SEO + căutare AI, într-un singur plan.", points: ["Tot ce include SEO", "Monitorizare în 5 asistenți AI", "Optimizare de conversie lunară"], service: "aeo-geo", featured: true }
     ]
   },
   en: {
     projects: [
-      { name: "Landing page", price: "€900", unit: "one-off", desc: "One page for one offer or campaign. Live in 10 business days.", points: ["Persuasive copy", "Design and build", "Full tracking", "A/B test variant"], service: "landing-pages" },
-      { name: "Business website", price: "€2,400", unit: "one-off", desc: "Up to 8 pages, copy included, ready for Google and AI. Live in 3–4 weeks.", points: ["Copy in EN + RO", "Custom design", "Technical SEO and schema", "90+ PageSpeed guaranteed"], service: "web-development", featured: true },
-      { name: "Online store", price: "€4,900", unit: "one-off", desc: "Up to 200 products, payments, invoicing and shipping. Live in 6–8 weeks.", points: ["One-page checkout", "Integrations included", "Product SEO", "60 days of support"], service: "magazine-online" },
-      { name: "Branding", price: "€1,800", unit: "one-off", desc: "Positioning, a complete identity and a brand guide. Ready in 3 weeks.", points: ["Messaging and voice", "Logo and identity", "6 templates", "Every source file"], service: "branding-design" },
+      { name: "Landing page", price: "€400", unit: "one-off", desc: "One page for one offer or campaign. Live in 10 business days.", points: ["Persuasive copy", "Design and build", "Full tracking", "A/B test variant"], service: "landing-pages" },
+      { name: "Business website", price: "€900", unit: "one-off", desc: "Up to 6 pages, copy included, ready for Google and AI. Live in 3–4 weeks.", points: ["Copy in EN + RO", "Custom design", "Technical SEO and schema", "90+ PageSpeed guaranteed"], service: "web-development", featured: true },
+      { name: "Online store", price: "€3,000", unit: "one-off", desc: "Up to 100 products, payments, invoicing and shipping. Live in 6–8 weeks.", points: ["One-page checkout", "Integrations included", "Product SEO", "60 days of support"], service: "magazine-online" },
+      { name: "Branding", price: "€500", unit: "one-off", desc: "Positioning, a complete identity and a brand guide. Ready in 3 weeks.", points: ["Messaging and voice", "Logo and identity", "6 templates", "Every source file"], service: "branding-design" },
       { name: "AI pilot", price: "€1,900", unit: "one-off", desc: "One automation in production in 3 weeks, with time saved measured.", points: ["Process audit", "Works with your tools", "Human sign-off", "The 5-hour guarantee"], service: "ai-automatizari" }
     ],
     monthly: [
-      { name: "Care", price: "€149", unit: "/ month", desc: "A secure, fast site that stays online.", points: ["Updates and daily backups", "24/7 monitoring", "4 business-hour response"], service: "mentenanta" },
-      { name: "Local SEO", price: "€490", unit: "/ month", desc: "The top three on Google Maps.", points: ["Google Business Profile", "Review system", "Local pages"], service: "seo-local" },
-      { name: "SEO", price: "€900", unit: "/ month", desc: "5 improvements shipped every week.", points: ["Up to 8 articles a month", "Technical fixes", "A report every Monday"], service: "seo" },
-      { name: "Growth", price: "€1,400", unit: "/ month", desc: "SEO + AI search, in one plan.", points: ["Everything in SEO", "Tracking across 5 AI assistants", "Monthly conversion optimisation"], service: "aeo-geo", featured: true }
+      { name: "Care", price: "€69", unit: "/ month", desc: "A secure, fast site that stays online.", points: ["Updates and daily backups", "24/7 monitoring", "4 business-hour response"], service: "mentenanta" },
+      { name: "Local SEO", price: "€290", unit: "/ month", desc: "The top three on Google Maps.", points: ["Google Business Profile", "Review system", "Local pages"], service: "seo-local" },
+      { name: "SEO", price: "€690", unit: "/ month", desc: "5 improvements shipped every week.", points: ["Up to 8 articles a month", "Technical fixes", "A report every Monday"], service: "seo" },
+      { name: "Growth", price: "€990", unit: "/ month", desc: "SEO + AI search, in one plan.", points: ["Everything in SEO", "Tracking across 5 AI assistants", "Monthly conversion optimisation"], service: "aeo-geo", featured: true }
     ]
   }
 };
@@ -140,7 +140,7 @@ export const projects: L<Project[]> = {
 
 export const homeFaqs: L<[string, string][]> = {
   ro: [
-    ["Cât costă un site web pentru o firmă?", "Un landing page pornește de la 900 €, un site de prezentare de la 2.400 €, iar un magazin online de la 4.900 €. Toate prețurile sunt publice, iar suma finală o primești fixă, în scris, înainte să plătești ceva."],
+    ["Cât costă un site web pentru o firmă?", "Un landing page pornește de la 400 €, un site de prezentare de la 900 €, iar un magazin online de la 3.000 €. Toate prețurile sunt publice, iar suma finală o primești fixă, în scris, înainte să plătești ceva."],
     ["Cât durează?", "Un landing page: 10 zile lucrătoare. Un site de prezentare: 3–4 săptămâni. Un magazin online: 6–8 săptămâni. Termenele intră în contract, nu rămân simple promisiuni."],
     ["Ce se întâmplă dacă nu sunt mulțumit?", "După prima etapă vezi structura și primele texte. Dacă nu vrei să continuăm, îți returnăm avansul integral. La serviciile lunare poți cere banii înapoi după prima lună. Preferăm un client mulțumit unuia prins într-un contract."],
     ["Trebuie să știu exact ce îmi trebuie?", "Deloc. Spune-ne doar ce vinzi și unde simți că pierzi clienți sau timp. În 30 de minute stabilim împreună ce merită făcut primul și ce poate aștepta."],
@@ -149,11 +149,11 @@ export const homeFaqs: L<[string, string][]> = {
     ["Ce înseamnă că site-ul e pregătit pentru căutarea AI?", "Că asistenți ca ChatGPT, Perplexity și Google AI Overviews îl pot citi, înțelege și cita când cineva întreabă de ce oferi tu. Tehnic: conținut randat pe server, date structurate, răspunsuri directe și fișier llms.txt."],
     ["Cu cine vorbesc în timpul proiectului?", "Direct cu oamenii care lucrează la site-ul tău, fără account manageri și fără tichete. Orice mesaj trimis prin site ajunge la Gino, fondatorul. Răspundem în maximum o zi lucrătoare."],
     ["Cum aleg o firmă de web design?", "Cere trei lucruri înainte să semnezi: prețul final în scris, termenul în contract și linkuri către site-uri live pe care le poți deschide pe telefon. Apoi întreabă cine scrie textele, al cui va fi site-ul după lansare și ce se întâmplă dacă nu ești mulțumit. La Bloc, toate răspunsurile sunt publice, chiar pe această pagină."],
-    ["Ce diferență este între SEO și AEO?", "SEO te aduce în rezultatele Google. AEO (answer engine optimisation) te face citat și recomandat în răspunsurile asistenților AI, ca ChatGPT, Perplexity și Google AI Overviews. Ambele pornesc de la aceleași baze: un site rapid, conținut clar și date structurate. Le facem separat sau împreună, în planul Creștere, la 1.400 €/lună."],
+    ["Ce diferență este între SEO și AEO?", "SEO te aduce în rezultatele Google. AEO (answer engine optimisation) te face citat și recomandat în răspunsurile asistenților AI, ca ChatGPT, Perplexity și Google AI Overviews. Ambele pornesc de la aceleași baze: un site rapid, conținut clar și date structurate. Le facem separat sau împreună, în planul Creștere, la 990 €/lună."],
     ["Unde lucrați?", "Bloc este un studio din România. Lucrăm cu firme din toată țara, din Marea Britanie și din restul Europei, remote, cu întâlniri video."]
   ],
   en: [
-    ["How much does a business website cost?", "Landing pages start at €900, business websites at €2,400 and online stores at €4,900. Every price is public, and you get your final fixed figure in writing before you pay anything."],
+    ["How much does a business website cost?", "Landing pages start at €400, business websites at €900 and online stores at €3,000. Every price is public, and you get your final fixed figure in writing before you pay anything."],
     ["How long does it take?", "A landing page: 10 business days. A business website: 3–4 weeks. An online store: 6–8 weeks. Timelines go into the contract, not just into a promise."],
     ["What if I'm not happy?", "After the first stage you see the structure and first copy. If you don't want to continue, we refund your deposit in full. On monthly services you can ask for your money back after month one. We'd rather have a happy client than one stuck in a contract."],
     ["Do I need to know exactly what I need?", "Not at all. Just tell us what you sell and where you feel you're losing customers or time. In 30 minutes we'll agree what's worth doing first and what can wait."],
@@ -162,7 +162,7 @@ export const homeFaqs: L<[string, string][]> = {
     ["What does ready for AI search mean?", "That assistants like ChatGPT, Perplexity and Google AI Overviews can read, understand and cite your site when someone asks about what you offer. Technically: server-rendered content, structured data, direct answers and an llms.txt file."],
     ["Who do I talk to during the project?", "Directly with the people working on your site, with no account managers and no tickets. Every message sent through the site reaches Gino, the founder. We reply within one business day."],
     ["How do I choose a web design agency?", "Ask for three things before you sign: the final price in writing, the deadline in the contract and links to live sites you can open on your phone. Then ask who writes the copy, who owns the site after launch and what happens if you're not happy. At Bloc, every one of those answers is public, right on this page."],
-    ["What is the difference between SEO and AEO?", "SEO gets you into Google's results. AEO (answer engine optimisation) gets you cited and recommended in the answers of AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Both rest on the same foundations: a fast site, clear content and structured data. We do them separately or together in the Growth plan, at €1,400/month."],
+    ["What is the difference between SEO and AEO?", "SEO gets you into Google's results. AEO (answer engine optimisation) gets you cited and recommended in the answers of AI assistants such as ChatGPT, Perplexity and Google AI Overviews. Both rest on the same foundations: a fast site, clear content and structured data. We do them separately or together in the Growth plan, at €990/month."],
     ["Where is Bloc based?", "In Romania. We work with businesses across Romania, the UK and the rest of Europe, remotely, with video calls."]
   ]
 };
@@ -175,9 +175,9 @@ export const pricingFaqs: L<[string, string][]> = {
     ["Emiteți factură?", "Da, factură fiscală pentru fiecare plată, în lei sau euro, pentru firme din România și din UE."],
     ["Pot combina servicii?", "Da. Un site nou plus 3 luni de SEO primește 10% reducere la proiect."],
     ["De ce sunteți mai ieftini decât o agenție mare?", "Nu pentru că tăiem din calitate. Nu plătim birouri de prestigiu, account manageri sau prezentări. Folosim AI și unelte proprii ca să lucrăm mai repede, iar diferența rămâne la tine."],
-    ["Cât costă un site de prezentare în România?", "Piața e foarte largă: de la câteva sute de euro pentru un șablon adaptat până la peste 10.000 € la agențiile mari. La Bloc, un site de prezentare cu design pe măsură, texte incluse, SEO tehnic și garanția de 90+ PageSpeed pornește de la 2.400 €, preț fix, live în 3–4 săptămâni."],
-    ["Cât costă SEO pe lună?", "SEO: 900 €/lună. SEO local: 490 €/lună pentru o locație, plus 190 € pentru fiecare locație în plus. AEO: 750 €/lună. SEO și AEO împreună, în planul Creștere: 1.400 €/lună. Fără taxă de pornire și fără contract pe termen lung."],
-    ["Cât costă mentenanța unui site pe lună?", "De la 149 €/lună (Esențial), 290 € cu 3 ore de modificări incluse (Profesional) sau 490 € cu 6 ore incluse și răspuns în 2 ore (Business). Toate includ actualizări, backup zilnic, monitorizare 24/7 și securitate."]
+    ["Cât costă un site de prezentare în România?", "Piața e foarte largă: de la câteva sute de euro pentru un șablon adaptat până la peste 10.000 € la agențiile mari. La Bloc, un site de prezentare cu design pe măsură, texte incluse, SEO tehnic și garanția de 90+ PageSpeed pornește de la 900 €, preț fix, live în 3–4 săptămâni."],
+    ["Cât costă SEO pe lună?", "SEO: 690 €/lună. SEO local: 290 €/lună pentru o locație, plus 109 € pentru fiecare locație în plus. AEO: de la 490 €/lună. SEO și AEO împreună, în planul Creștere: 990 €/lună. Fără taxă de pornire și fără contract pe termen lung."],
+    ["Cât costă mentenanța unui site pe lună?", "De la 69 €/lună (Esențial), 180 € cu 3 ore de modificări incluse (Profesional) sau 420 € cu 6 ore incluse și răspuns în 2 ore (Business). Toate includ actualizări, backup zilnic, monitorizare 24/7 și securitate."]
   ],
   en: [
     ["Why fixed prices?", "Because you plan a budget, not a risk. If a project takes longer than we estimated, that cost is ours."],
@@ -186,9 +186,9 @@ export const pricingFaqs: L<[string, string][]> = {
     ["Do you issue invoices?", "Yes, a proper invoice for every payment, in EUR or RON, for businesses in Romania, the UK and the EU."],
     ["Can I combine services?", "Yes. A new website plus 3 months of SEO gets 10% off the project."],
     ["Why are you cheaper than a big agency?", "Not by cutting corners. We don't pay for prestige offices, account managers or pitch decks. We use AI and our own tools to work faster, and the savings stay with you."],
-    ["How much does a business website cost?", "The market range is wide: from a few hundred euros for an adapted template to over €10,000 at large agencies. At Bloc, a custom-designed business website with copy, technical SEO and a 90+ PageSpeed guarantee starts at €2,400, fixed, live in 3–4 weeks."],
-    ["How much does SEO cost per month?", "SEO: €900/month. Local SEO: €490/month for one location, plus €190 for each extra location. AEO: €750/month. SEO and AEO together in the Growth plan: €1,400/month. No setup fee and no long-term contract."],
-    ["How much does website maintenance cost per month?", "From €149/month (Essential), €290 with 3 hours of changes included (Professional) or €490 with 6 hours included and a 2-hour response (Business). All include updates, daily backups, 24/7 monitoring and security."]
+    ["How much does a business website cost?", "The market range is wide: from a few hundred euros for an adapted template to over €10,000 at large agencies. At Bloc, a custom-designed business website with copy, technical SEO and a 90+ PageSpeed guarantee starts at €900, fixed, live in 3–4 weeks."],
+    ["How much does SEO cost per month?", "SEO: €690/month. Local SEO: €290/month for one location, plus €109 for each extra location. AEO: from €490/month. SEO and AEO together in the Growth plan: €990/month. No setup fee and no long-term contract."],
+    ["How much does website maintenance cost per month?", "From €69/month (Essential), €180 with 3 hours of changes included (Professional) or €420 with 6 hours included and a 2-hour response (Business). All include updates, daily backups, 24/7 monitoring and security."]
   ]
 };
 

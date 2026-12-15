@@ -10,22 +10,22 @@ import { services, type ServiceKey } from "@/lib/content/services";
 const path = "/web-design-romania";
 
 const meta = {
-  ro: ["Web design și creare site-uri în România | Bloc", "Studio de web design din România: site-uri de prezentare de la 2.400 €, magazine online, SEO local și Google Maps. Preț fix, răspuns în 1 zi lucrătoare."],
-  en: ["Web design agency in Romania | Bloc", "A web design studio in Romania: business websites from €2,400, online stores, local SEO and Google Maps. Fixed prices, a reply within 1 business day."]
+  ro: ["Web design și creare site-uri în România | Bloc", "Studio de web design din România: site-uri de prezentare de la 900 €, magazine online, SEO local și Google Maps. Preț fix, răspuns în 1 zi lucrătoare."],
+  en: ["Web design agency in Romania | Bloc", "A web design studio in Romania: business websites from €900, online stores, local SEO and Google Maps. Fixed prices, a reply within 1 business day."]
 };
 
 const faqs: Record<Locale, [string, string][]> = {
   ro: [
-    ["Cât costă un site în România?", "La Bloc, un site de prezentare pornește de la 2.400 €, preț fix, cu texte, SEO tehnic și 90+ PageSpeed garantat, live în 3–4 săptămâni. Un landing page pornește de la 900 €, iar un magazin online de la 4.900 €. Prețul e același oriunde ai fi în țară."],
+    ["Cât costă un site în România?", "La Bloc, un site de prezentare pornește de la 900 €, preț fix, cu texte, SEO tehnic și 90+ PageSpeed garantat, live în 3–4 săptămâni. Un landing page pornește de la 400 €, iar un magazin online de la 3.000 €. Prețul e același oriunde ai fi în țară."],
     ["Lucrați cu firme din toată țara?", "Da. Lucrăm cu firme din toată România, din Marea Britanie și din restul Europei. Totul se face remote, cu întâlniri video, așa că ritmul e același pentru toți clienții."],
-    ["Mă puteți ajuta să apar în Google Maps în zona mea?", "Da. Planul de SEO local, de la 490 €/lună, include optimizarea Google Business Profile, un sistem prin care să ceri recenzii și pagini locale pe site. Primele mișcări apar de obicei în 30 de zile."],
+    ["Mă puteți ajuta să apar în Google Maps în zona mea?", "Da. Planul de SEO local, de la 290 €/lună, include optimizarea Google Business Profile, un sistem prin care să ceri recenzii și pagini locale pe site. Primele mișcări apar de obicei în 30 de zile."],
     ["Emiteți factură în lei?", "Da. Emitem factură fiscală pentru fiecare plată, în lei sau în euro, pentru firme din România și din UE."],
     ["Cât de repede putem începe?", "Îți răspundem în maximum o zi lucrătoare, vorbim 30 de minute în aceeași săptămână, iar oferta fixă vine la 48 de ore după discuție. Luăm maximum patru proiecte noi pe lună, așa că îți spunem sincer când putem începe."]
   ],
   en: [
-    ["How much does a website cost in Romania?", "At Bloc, a business website starts at €2,400, fixed, with copy, technical SEO and a guaranteed 90+ PageSpeed score, live in 3–4 weeks. A landing page starts at €900 and an online store at €4,900. The price is the same wherever you are."],
+    ["How much does a website cost in Romania?", "At Bloc, a business website starts at €900, fixed, with copy, technical SEO and a guaranteed 90+ PageSpeed score, live in 3–4 weeks. A landing page starts at €400 and an online store at €3,000. The price is the same wherever you are."],
     ["Do you work with businesses across the country?", "Yes. We work with businesses across Romania, the UK and the rest of Europe. Everything runs remotely, with video calls, so every client gets the same pace."],
-    ["Can you help me show up on Google Maps in my area?", "Yes. The local SEO plan, from €490/month, covers your Google Business Profile, a simple way to ask for reviews and local pages on your site. The first movement usually shows within 30 days."],
+    ["Can you help me show up on Google Maps in my area?", "Yes. The local SEO plan, from €290/month, covers your Google Business Profile, a simple way to ask for reviews and local pages on your site. The first movement usually shows within 30 days."],
     ["Do you invoice in lei?", "Yes. We issue a proper invoice for every payment, in RON or EUR, for businesses in Romania and the EU."],
     ["How soon can we start?", "We reply within one business day, talk for 30 minutes the same week and send a fixed quote 48 hours after the call. We take on at most four new projects a month, so we'll tell you honestly when we can start."]
   ]
@@ -60,7 +60,7 @@ export default async function WebDesignRomania({ params }: { params: Promise<{ l
     <section className="shell section-tight" style={{ paddingTop: 0 }}>
       <div className="answer-box">
         <h2>{ro ? "Cât costă un site în România?" : "How much does a website cost in Romania?"}</h2>
-        <p>{ro ? "Un site de prezentare făcut de Bloc pornește de la 2.400 €, preț fix, cu texte, SEO tehnic și 90+ PageSpeed garantat, live în 3–4 săptămâni. Un landing page pornește de la 900 €, un magazin online de la 4.900 €, iar SEO local pentru Google Maps de la 490 €/lună." : "A Bloc business website starts at €2,400, fixed, with copy, technical SEO and a guaranteed 90+ PageSpeed score, live in 3–4 weeks. A landing page starts at €900, an online store at €4,900 and local SEO for Google Maps at €490/month."}</p>
+        <p>{ro ? "Un site de prezentare făcut de Bloc pornește de la 900 €, preț fix, cu texte, SEO tehnic și 90+ PageSpeed garantat, live în 3–4 săptămâni. Un landing page pornește de la 400 €, un magazin online de la 3.000 €, iar SEO local pentru Google Maps de la 290 €/lună." : "A Bloc business website starts at €900, fixed, with copy, technical SEO and a guaranteed 90+ PageSpeed score, live in 3–4 weeks. A landing page starts at €400, an online store at €3,000 and local SEO for Google Maps at €290/month."}</p>
       </div>
     </section>
 

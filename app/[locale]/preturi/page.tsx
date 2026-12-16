@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { breadcrumbSchema, faqSchema, orgRef, pageMetadata, siteUrl, webPageSchema } from "@/lib/seo";
 import { JsonLd } from "@/components/json-ld";
 import { Guarantees, PlanCard } from "@/components/sections";
@@ -25,6 +26,7 @@ export default async function Pricing({ params }: { params: Promise<{ locale: st
     <JsonLd locale={locale} nodes={[webPageSchema(locale, "/preturi", meta[locale][0], meta[locale][1]), catalog, faqSchema(pricingFaqs[locale]), breadcrumbSchema(locale, [[ro ? "Prețuri" : "Pricing", "/preturi"]])]} />
     <PageIntro locale={locale} crumbs={[[ro ? "Prețuri" : "Pricing"]]} title={ro ? "Prețuri fixe. Publice. Fără surprize." : "Fixed prices. Public. No surprises."} accent={ro ? "Publice." : "Public."} text={ro ? "Majoritatea agențiilor îți spun prețul abia după trei call-uri. Noi punem aici prețul de pornire, ca să poți decide în liniște. Suma exactă depinde de mărimea și complexitatea site-ului: o primești în scris înainte să începem și nu se schimbă pe parcurs." : "Most agencies only tell you the price after three calls. We put the starting price right here, so you can decide in your own time. The exact figure depends on the size and complexity of your site: you get it in writing before we start, and it does not change along the way."} />
     <section className="shell section-tight" style={{ paddingTop: 0 }}>
+      <div className="cta-row" style={{ marginBottom: 56 }}><Link className="btn" href={`/${locale}/cat-costa-un-site`}>{ro ? "Calculează prețul proiectului tău" : "Work out your project price"} →</Link></div>
       <div className="meta eyebrow">{ro ? "Proiecte, plătite o singură dată" : "Projects, paid once"}</div>
       <div className="plan-grid" style={{ marginTop: 24 }}>{p.projects.map(x => <PlanCard key={x.name} plan={x} locale={locale} />)}</div>
     </section>

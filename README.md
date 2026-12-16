@@ -44,6 +44,10 @@ Every page outputs one JSON-LD `@graph` with `Organization` + `ProfessionalServi
 | `CONTACT_FROM_EMAIL` | Sender on a Resend-verified domain, for example `Gino de la Bloc <salut@bloc.ro>`. |
 | `CONTACT_TO_EMAIL` | Team inbox for enquiries and audit leads. Also the reply-to on report emails. |
 | `AUDIT_SIGNING_SECRET` | Long random string used to sign shareable score cards, for example from `openssl rand -base64 32`. Required in production for sharing. |
+| `GOOGLE_PLACES_API_KEY` | Google Places API (New) key for the Google Maps check at `/audit/google-maps`. Restrict it to the Places API (New). Without it, the page shows a "request a manual check" form instead. |
+| `MAPS_DAILY_LIMIT` | Maximum Google Maps checks per day per server instance (default `15`; each check is two API calls). Also set a daily request quota in Google Cloud as the hard cap. |
+
+Free lead tools: `/cat-costa-un-site` (price configurator, prices in `lib/content/estimator.ts`), `/calculator-automatizare` (manual-work hours and AI pilot payback) and `/audit/google-maps`. All three send the visitor's answers into the contact form.
 
 Without the Resend variables, the contact form falls back to a prepared `mailto:` and the audit report is offered as a download only (no email, no team notification).
 

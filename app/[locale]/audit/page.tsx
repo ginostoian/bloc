@@ -42,6 +42,7 @@ export default async function Audit({ params }: { params: Promise<{ locale: stri
       <p className="lead" style={{ marginTop: 28 }}>{ro ? "Introdu adresa site-ului. În 30 de secunde afli cât de repede se încarcă, ce înțelege Google, dacă ChatGPT te poate cita și ce îi face pe vizitatori să plece. Fără cont, fără card." : "Enter your website address. In 30 seconds you will know how fast it loads, what Google understands, whether ChatGPT can cite you and what makes visitors leave. No account, no card."}</p>
       <div style={{ marginTop: 40 }}><AuditTool locale={locale} /></div>
       <p className="body" style={{ marginTop: 26 }}>{ro ? "Vrei să vezi cum stai față de un concurent?" : "Want to see how you stack up against a competitor?"} <Link className="link-arrow" href={`/${locale}/audit/duel`}>{ro ? "Încearcă duelul de site-uri" : "Try the head-to-head audit"} →</Link></p>
+      <p className="body" style={{ marginTop: 10 }}>{ro ? "Ai o afacere locală?" : "Run a local business?"} <Link className="link-arrow" href={`/${locale}/audit/google-maps`}>{ro ? "Compară-te cu primii 3 din Google Maps" : "Compare yourself with the Google Maps top 3"} →</Link></p>
     </section>
     <section className="shell section">
       <div className="meta eyebrow">{ro ? "Ce verificăm" : "What we check"}</div>

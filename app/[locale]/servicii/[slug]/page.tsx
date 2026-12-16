@@ -106,6 +106,9 @@ export default async function ServiceDetail({ params }: { params: Promise<{ loca
           <p className="lead">{s.price.note}</p>
           <p className="body anchor-note">{s.price.anchor}</p>
           <div className="cta-row" style={{ marginTop: 26 }}><Link className="btn" href={`/${locale}/contact?topic=${s.slug}`}>{ro ? "Cere oferta fixă" : "Get a fixed quote"} →</Link><Link className="btn btn-outline" href={`/${locale}/preturi`}>{ro ? "Toate prețurile" : "All pricing"}</Link></div>
+          {["web-development", "magazine-online", "landing-pages"].includes(s.slug) ? <p className="body" style={{ marginTop: 22 }}>{ro ? "Vrei o cifră pentru proiectul tău?" : "Want a figure for your project?"} <Link className="link-arrow" href={`/${locale}/cat-costa-un-site`}>{ro ? "Calculează prețul în 60 de secunde" : "Work out the price in 60 seconds"} →</Link></p> : null}
+          {s.slug === "seo-local" ? <p className="body" style={{ marginTop: 22 }}>{ro ? "Cum stai acum în hartă?" : "Where do you stand on the map today?"} <Link className="link-arrow" href={`/${locale}/audit/google-maps`}>{ro ? "Compară-te gratuit cu primii 3" : "Compare yourself with the top 3 for free"} →</Link></p> : null}
+          {s.slug === "ai-automatizari" ? <p className="body" style={{ marginTop: 22 }}>{ro ? "Cât timp pierde echipa ta cu muncă manuală?" : "How much time does your team lose to manual work?"} <Link className="link-arrow" href={`/${locale}/calculator-automatizare`}>{ro ? "Calculează orele și banii" : "Work out the hours and money"} →</Link></p> : null}
         </div>
         <div className="guarantee big"><span className="seal" aria-hidden="true">✓</span><div className="meta accent">{ro ? "Garanție" : "Guarantee"}</div><h3>{s.guarantee[0]}</h3><p>{s.guarantee[1]}</p></div>
       </div>
